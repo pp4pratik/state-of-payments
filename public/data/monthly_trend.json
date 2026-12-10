@@ -220,5 +220,11 @@
     "banks_live": 758.0,
     "total_volume_mn": 25466.7,
     "total_value_cr": 3152929.46
+  },
+  {
+    "month": "2026-11-01",
+    "banks_live": 763.0,
+    "total_volume_mn": 24715.0,
+    "total_value_cr": 3112916.56
   }
 ]

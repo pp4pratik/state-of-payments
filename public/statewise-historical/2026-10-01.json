@@ -1,0 +1,7031 @@
+[
+  {
+    "state": "MAHARASHTRA",
+    "district": "MUMBAI SUBURBAN",
+    "month": "2026-10-01",
+    "volume_mn": 643.521113,
+    "value_cr": 67368.01118410613,
+    "volume_share_pct": 2.53,
+    "value_share_pct": 2.14
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "PUNE",
+    "month": "2026-10-01",
+    "volume_mn": 481.377893,
+    "value_cr": 55383.86503584705,
+    "volume_share_pct": 1.89,
+    "value_share_pct": 1.76
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "MUMBAI",
+    "month": "2026-10-01",
+    "volume_mn": 296.086587,
+    "value_cr": 26846.326061689233,
+    "volume_share_pct": 1.16,
+    "value_share_pct": 0.85
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "THANE",
+    "month": "2026-10-01",
+    "volume_mn": 278.785318,
+    "value_cr": 32437.393032909,
+    "volume_share_pct": 1.09,
+    "value_share_pct": 1.03
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "RAIGAD",
+    "month": "2026-10-01",
+    "volume_mn": 82.017985,
+    "value_cr": 9732.371402830999,
+    "volume_share_pct": 0.32,
+    "value_share_pct": 0.31
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "NAGPUR",
+    "month": "2026-10-01",
+    "volume_mn": 77.672101,
+    "value_cr": 10592.813553282002,
+    "volume_share_pct": 0.3,
+    "value_share_pct": 0.34
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "NASHIK",
+    "month": "2026-10-01",
+    "volume_mn": 74.053277,
+    "value_cr": 10244.255281093998,
+    "volume_share_pct": 0.29,
+    "value_share_pct": 0.32
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "PALGHAR",
+    "month": "2026-10-01",
+    "volume_mn": 68.835824,
+    "value_cr": 7771.8790388279995,
+    "volume_share_pct": 0.27,
+    "value_share_pct": 0.25
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "CHHATRAPATI SAMBHAJI NAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 55.522128,
+    "value_cr": 7083.978184420999,
+    "volume_share_pct": 0.22,
+    "value_share_pct": 0.22
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "SOLAPUR",
+    "month": "2026-10-01",
+    "volume_mn": 47.838978,
+    "value_cr": 7223.611883477002,
+    "volume_share_pct": 0.19,
+    "value_share_pct": 0.23
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "AHILYANAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 46.978116,
+    "value_cr": 7279.783914092,
+    "volume_share_pct": 0.18,
+    "value_share_pct": 0.23
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "KOLHAPUR",
+    "month": "2026-10-01",
+    "volume_mn": 39.488429,
+    "value_cr": 5402.128464839002,
+    "volume_share_pct": 0.16,
+    "value_share_pct": 0.17
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "SATARA",
+    "month": "2026-10-01",
+    "volume_mn": 31.26827,
+    "value_cr": 4074.081878532002,
+    "volume_share_pct": 0.12,
+    "value_share_pct": 0.13
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "SANGLI",
+    "month": "2026-10-01",
+    "volume_mn": 27.649428,
+    "value_cr": 3951.9560491470024,
+    "volume_share_pct": 0.11,
+    "value_share_pct": 0.13
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "JALGAON",
+    "month": "2026-10-01",
+    "volume_mn": 24.545007,
+    "value_cr": 3741.8056926840036,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.12
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "NANDED",
+    "month": "2026-10-01",
+    "volume_mn": 23.394385,
+    "value_cr": 3364.9303968920008,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "LATUR",
+    "month": "2026-10-01",
+    "volume_mn": 22.778544,
+    "value_cr": 2988.715283785001,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.09
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "AMRAVATI",
+    "month": "2026-10-01",
+    "volume_mn": 19.282023,
+    "value_cr": 2768.7238769390005,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.09
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "BEED",
+    "month": "2026-10-01",
+    "volume_mn": 19.20683,
+    "value_cr": 3055.048722711001,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "BULDHANA",
+    "month": "2026-10-01",
+    "volume_mn": 16.353577,
+    "value_cr": 2214.586911679002,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "DHARASHIV",
+    "month": "2026-10-01",
+    "volume_mn": 15.135901,
+    "value_cr": 2075.2310133410006,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "CHANDRAPUR",
+    "month": "2026-10-01",
+    "volume_mn": 14.471471,
+    "value_cr": 1941.776335826001,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "YAVATMAL",
+    "month": "2026-10-01",
+    "volume_mn": 14.24336,
+    "value_cr": 1880.737618944001,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "JALNA",
+    "month": "2026-10-01",
+    "volume_mn": 13.758675,
+    "value_cr": 1989.3807628290017,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "DHULE",
+    "month": "2026-10-01",
+    "volume_mn": 12.007101,
+    "value_cr": 1764.253247558001,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "AKOLA",
+    "month": "2026-10-01",
+    "volume_mn": 11.68061,
+    "value_cr": 1608.3338218730012,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "PARBHANI",
+    "month": "2026-10-01",
+    "volume_mn": 11.352971,
+    "value_cr": 1561.414257914,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "RATNAGIRI",
+    "month": "2026-10-01",
+    "volume_mn": 10.017758,
+    "value_cr": 1376.983282101,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "WARDHA",
+    "month": "2026-10-01",
+    "volume_mn": 8.086807,
+    "value_cr": 1091.841417973,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "HINGOLI",
+    "month": "2026-10-01",
+    "volume_mn": 7.771434,
+    "value_cr": 984.9454090969997,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "NANDURBAR",
+    "month": "2026-10-01",
+    "volume_mn": 6.666736,
+    "value_cr": 888.299459598,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "WASHIM",
+    "month": "2026-10-01",
+    "volume_mn": 6.656062,
+    "value_cr": 881.146190555,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "GONDIA",
+    "month": "2026-10-01",
+    "volume_mn": 6.328608,
+    "value_cr": 953.2954511280004,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "BHANDARA",
+    "month": "2026-10-01",
+    "volume_mn": 5.46399,
+    "value_cr": 876.5644596520001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "SINDHUDURG",
+    "month": "2026-10-01",
+    "volume_mn": 5.333428,
+    "value_cr": 764.4610274519997,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "MAHARASHTRA",
+    "district": "GADCHIROLI",
+    "month": "2026-10-01",
+    "volume_mn": 4.803326,
+    "value_cr": 674.6234114139999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "GAUTAM BUDDHA NAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 208.060203,
+    "value_cr": 20707.294972850992,
+    "volume_share_pct": 0.82,
+    "value_share_pct": 0.66
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "LUCKNOW",
+    "month": "2026-10-01",
+    "volume_mn": 117.506373,
+    "value_cr": 13406.946988446005,
+    "volume_share_pct": 0.46,
+    "value_share_pct": 0.43
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "GHAZIABAD",
+    "month": "2026-10-01",
+    "volume_mn": 110.811302,
+    "value_cr": 13408.624086585,
+    "volume_share_pct": 0.44,
+    "value_share_pct": 0.43
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "PRAYAGRAJ",
+    "month": "2026-10-01",
+    "volume_mn": 47.783597,
+    "value_cr": 5184.5431470270005,
+    "volume_share_pct": 0.19,
+    "value_share_pct": 0.16
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "VARANASI",
+    "month": "2026-10-01",
+    "volume_mn": 43.283561,
+    "value_cr": 5645.456091979001,
+    "volume_share_pct": 0.17,
+    "value_share_pct": 0.18
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "KANPUR NAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 41.621112,
+    "value_cr": 5750.800329687001,
+    "volume_share_pct": 0.16,
+    "value_share_pct": 0.18
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "AGRA",
+    "month": "2026-10-01",
+    "volume_mn": 39.262394,
+    "value_cr": 5459.619303614,
+    "volume_share_pct": 0.15,
+    "value_share_pct": 0.17
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "GORAKHPUR",
+    "month": "2026-10-01",
+    "volume_mn": 36.97404,
+    "value_cr": 4573.2564292550005,
+    "volume_share_pct": 0.15,
+    "value_share_pct": 0.15
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "MEERUT",
+    "month": "2026-10-01",
+    "volume_mn": 33.347086,
+    "value_cr": 4939.654774370001,
+    "volume_share_pct": 0.13,
+    "value_share_pct": 0.16
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "MATHURA",
+    "month": "2026-10-01",
+    "volume_mn": 24.815233,
+    "value_cr": 3255.9818942760016,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "BAREILLY",
+    "month": "2026-10-01",
+    "volume_mn": 24.118075,
+    "value_cr": 3405.6990724720004,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "ALIGARH",
+    "month": "2026-10-01",
+    "volume_mn": 23.590453,
+    "value_cr": 3115.5887217690015,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "MORADABAD",
+    "month": "2026-10-01",
+    "volume_mn": 20.480954,
+    "value_cr": 2956.0799756080023,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.09
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "SAHARANPUR",
+    "month": "2026-10-01",
+    "volume_mn": 20.456488,
+    "value_cr": 3031.2433526470018,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "BULANDSHAHR",
+    "month": "2026-10-01",
+    "volume_mn": 20.214235,
+    "value_cr": 2643.368829558001,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "JAUNPUR",
+    "month": "2026-10-01",
+    "volume_mn": 19.398092,
+    "value_cr": 2347.823504785001,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "AZAMGARH",
+    "month": "2026-10-01",
+    "volume_mn": 18.812463,
+    "value_cr": 2249.985871027001,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "KUSHINAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 17.538099,
+    "value_cr": 2040.0928178670006,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "MUZAFFARNAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 15.359602,
+    "value_cr": 2180.127677785001,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "DEORIA",
+    "month": "2026-10-01",
+    "volume_mn": 15.267366,
+    "value_cr": 1811.2999698210003,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "AYODHYA",
+    "month": "2026-10-01",
+    "volume_mn": 14.361507,
+    "value_cr": 1789.3634896960007,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "BIJNOR",
+    "month": "2026-10-01",
+    "volume_mn": 14.239175,
+    "value_cr": 1978.0551708630016,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "GHAZIPUR",
+    "month": "2026-10-01",
+    "volume_mn": 13.20351,
+    "value_cr": 1651.9363255630012,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "JHANSI",
+    "month": "2026-10-01",
+    "volume_mn": 13.078348,
+    "value_cr": 1813.190851868001,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "FIROZABAD",
+    "month": "2026-10-01",
+    "volume_mn": 12.387251,
+    "value_cr": 1699.2799634040016,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "PRATAPGARH",
+    "month": "2026-10-01",
+    "volume_mn": 12.199832,
+    "value_cr": 1432.497317055,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "GONDA",
+    "month": "2026-10-01",
+    "volume_mn": 11.997584,
+    "value_cr": 1502.0752183100003,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "BALLIA",
+    "month": "2026-10-01",
+    "volume_mn": 11.930412,
+    "value_cr": 1492.358030629,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "BARA BANKI",
+    "month": "2026-10-01",
+    "volume_mn": 11.876102,
+    "value_cr": 1379.7677106649999,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "HAPUR",
+    "month": "2026-10-01",
+    "volume_mn": 11.643073,
+    "value_cr": 1530.4025159020005,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "KHERI",
+    "month": "2026-10-01",
+    "volume_mn": 11.604834,
+    "value_cr": 1425.127772038,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "MAHRAJGANJ",
+    "month": "2026-10-01",
+    "volume_mn": 11.342732,
+    "value_cr": 1315.8862440299997,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "BASTI",
+    "month": "2026-10-01",
+    "volume_mn": 10.980237,
+    "value_cr": 1333.9081480839998,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "SULTANPUR",
+    "month": "2026-10-01",
+    "volume_mn": 10.863468,
+    "value_cr": 1300.8494836490001,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "SITAPUR",
+    "month": "2026-10-01",
+    "volume_mn": 10.772034,
+    "value_cr": 1297.0375643170005,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "RAMPUR",
+    "month": "2026-10-01",
+    "volume_mn": 10.714927,
+    "value_cr": 1547.776058420001,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "BAHRAICH",
+    "month": "2026-10-01",
+    "volume_mn": 10.206028,
+    "value_cr": 1283.7990503689998,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "RAE BARELI",
+    "month": "2026-10-01",
+    "volume_mn": 9.812912,
+    "value_cr": 1246.374543359,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "AMROHA",
+    "month": "2026-10-01",
+    "volume_mn": 9.806657,
+    "value_cr": 1360.2072784340003,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "SIDDHARTHNAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 9.682887,
+    "value_cr": 1139.2674390860002,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "MIRZAPUR",
+    "month": "2026-10-01",
+    "volume_mn": 9.494983,
+    "value_cr": 1241.227992289,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "SONBHADRA",
+    "month": "2026-10-01",
+    "volume_mn": 9.205665,
+    "value_cr": 1155.92029473,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "AMBEDKAR NAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 8.990024,
+    "value_cr": 1052.321716396,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "UNNAO",
+    "month": "2026-10-01",
+    "volume_mn": 8.895739,
+    "value_cr": 1231.1523853,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "MAU",
+    "month": "2026-10-01",
+    "volume_mn": 8.502743,
+    "value_cr": 1013.2314602549999,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "HARDOI",
+    "month": "2026-10-01",
+    "volume_mn": 8.478867,
+    "value_cr": 1124.282662502,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "ETAWAH",
+    "month": "2026-10-01",
+    "volume_mn": 8.304305,
+    "value_cr": 1039.895140019,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "BUDAUN",
+    "month": "2026-10-01",
+    "volume_mn": 8.297034,
+    "value_cr": 1126.0154284839996,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "SHAHJAHANPUR",
+    "month": "2026-10-01",
+    "volume_mn": 8.237377,
+    "value_cr": 1176.2249979730002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "CHANDAULI",
+    "month": "2026-10-01",
+    "volume_mn": 8.21213,
+    "value_cr": 1083.211270435,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "SAMBHAL",
+    "month": "2026-10-01",
+    "volume_mn": 7.772,
+    "value_cr": 1117.8564969370002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "BAGHPAT",
+    "month": "2026-10-01",
+    "volume_mn": 7.656499,
+    "value_cr": 1055.8834387359998,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "MAINPURI",
+    "month": "2026-10-01",
+    "volume_mn": 7.59391,
+    "value_cr": 960.2185823609999,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "BALRAMPUR",
+    "month": "2026-10-01",
+    "volume_mn": 7.393883,
+    "value_cr": 849.562778932,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "SHAMLI",
+    "month": "2026-10-01",
+    "volume_mn": 6.962573,
+    "value_cr": 976.4775138729999,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "AMETHI",
+    "month": "2026-10-01",
+    "volume_mn": 6.743158,
+    "value_cr": 819.7640609150002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "SANT KABIR NAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 6.737773,
+    "value_cr": 842.126448581,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "FATEHPUR",
+    "month": "2026-10-01",
+    "volume_mn": 6.593482,
+    "value_cr": 892.7445939350002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "HATHRAS",
+    "month": "2026-10-01",
+    "volume_mn": 6.587257,
+    "value_cr": 889.128920052,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "JALAUN",
+    "month": "2026-10-01",
+    "volume_mn": 6.37735,
+    "value_cr": 833.0740612189999,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "BHADOHI",
+    "month": "2026-10-01",
+    "volume_mn": 6.349269,
+    "value_cr": 756.7837559929999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "PILIBHIT",
+    "month": "2026-10-01",
+    "volume_mn": 6.317808,
+    "value_cr": 829.862945634,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "FARRUKHABAD",
+    "month": "2026-10-01",
+    "volume_mn": 6.275115,
+    "value_cr": 796.5073339219999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "ETAH",
+    "month": "2026-10-01",
+    "volume_mn": 6.222558,
+    "value_cr": 773.408017421,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "KANNAUJ",
+    "month": "2026-10-01",
+    "volume_mn": 6.126165,
+    "value_cr": 760.0792812829998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "AURAIYA",
+    "month": "2026-10-01",
+    "volume_mn": 6.017457,
+    "value_cr": 710.5885722830001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "KANPUR DEHAT",
+    "month": "2026-10-01",
+    "volume_mn": 5.634474,
+    "value_cr": 753.8926809469999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "BANDA",
+    "month": "2026-10-01",
+    "volume_mn": 5.168319,
+    "value_cr": 610.6055259880001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "KASGANJ",
+    "month": "2026-10-01",
+    "volume_mn": 4.372699,
+    "value_cr": 557.4551717039998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "KAUSHAMBI",
+    "month": "2026-10-01",
+    "volume_mn": 4.210921,
+    "value_cr": 546.615697119,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "LALITPUR",
+    "month": "2026-10-01",
+    "volume_mn": 4.093851,
+    "value_cr": 480.4599372679999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "HAMIRPUR",
+    "month": "2026-10-01",
+    "volume_mn": 3.837003,
+    "value_cr": 470.7190454990002,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "MAHOBA",
+    "month": "2026-10-01",
+    "volume_mn": 3.448073,
+    "value_cr": 402.3050268450001,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "CHITRAKOOT",
+    "month": "2026-10-01",
+    "volume_mn": 3.087233,
+    "value_cr": 374.89229523399996,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "UTTAR PRADESH",
+    "district": "SHRAWASTI",
+    "month": "2026-10-01",
+    "volume_mn": 2.694709,
+    "value_cr": 319.8510640009998,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "BENGALURU (URBAN)",
+    "month": "2026-10-01",
+    "volume_mn": 724.011731,
+    "value_cr": 96084.18132119105,
+    "volume_share_pct": 2.84,
+    "value_share_pct": 3.05
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "MYSURU",
+    "month": "2026-10-01",
+    "volume_mn": 55.643871,
+    "value_cr": 7955.7244592550005,
+    "volume_share_pct": 0.22,
+    "value_share_pct": 0.25
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "BENGALURU (RURAL)",
+    "month": "2026-10-01",
+    "volume_mn": 40.222508,
+    "value_cr": 5440.484034713002,
+    "volume_share_pct": 0.16,
+    "value_share_pct": 0.17
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "DAKSHINA KANNADA",
+    "month": "2026-10-01",
+    "volume_mn": 37.258807,
+    "value_cr": 5139.913286742001,
+    "volume_share_pct": 0.15,
+    "value_share_pct": 0.16
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "BELAGAVI",
+    "month": "2026-10-01",
+    "volume_mn": 35.965723,
+    "value_cr": 4880.660656510002,
+    "volume_share_pct": 0.14,
+    "value_share_pct": 0.15
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "TUMAKURU",
+    "month": "2026-10-01",
+    "volume_mn": 27.581714,
+    "value_cr": 4161.180962905002,
+    "volume_share_pct": 0.11,
+    "value_share_pct": 0.13
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "DHARWAD",
+    "month": "2026-10-01",
+    "volume_mn": 25.01101,
+    "value_cr": 3158.835409978001,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "KALABURAGI",
+    "month": "2026-10-01",
+    "volume_mn": 23.227901,
+    "value_cr": 3141.7020728760012,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "KOLARA",
+    "month": "2026-10-01",
+    "volume_mn": 23.053776,
+    "value_cr": 3407.498668136,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "HASSAN",
+    "month": "2026-10-01",
+    "volume_mn": 19.965841,
+    "value_cr": 3291.6790955910005,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "MANDYA",
+    "month": "2026-10-01",
+    "volume_mn": 18.110228,
+    "value_cr": 3121.782387756002,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "VIJAYAPURA",
+    "month": "2026-10-01",
+    "volume_mn": 17.907044,
+    "value_cr": 2590.821856539002,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "RAMANAGARA",
+    "month": "2026-10-01",
+    "volume_mn": 17.817395,
+    "value_cr": 2621.2009304890016,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "UDUPI",
+    "month": "2026-10-01",
+    "volume_mn": 17.628523,
+    "value_cr": 2439.992381903,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "SHIVAMOGGA",
+    "month": "2026-10-01",
+    "volume_mn": 17.572871,
+    "value_cr": 2526.0481194260005,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "BALLARI",
+    "month": "2026-10-01",
+    "volume_mn": 16.091203,
+    "value_cr": 2169.055687773001,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "BIDAR",
+    "month": "2026-10-01",
+    "volume_mn": 16.026278,
+    "value_cr": 2249.1591568570007,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "DAVANAGERE",
+    "month": "2026-10-01",
+    "volume_mn": 15.854196,
+    "value_cr": 2227.8264569540006,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "CHIKKABALLAPURA",
+    "month": "2026-10-01",
+    "volume_mn": 14.23198,
+    "value_cr": 2486.5513744870013,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "RAICHUR",
+    "month": "2026-10-01",
+    "volume_mn": 14.170013,
+    "value_cr": 1992.5686801549998,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "BAGALKOT",
+    "month": "2026-10-01",
+    "volume_mn": 13.177252,
+    "value_cr": 1805.7550949380004,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "CHITRADURGA",
+    "month": "2026-10-01",
+    "volume_mn": 12.603129,
+    "value_cr": 1895.482456599001,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "CHIKKAMAGALURU",
+    "month": "2026-10-01",
+    "volume_mn": 11.166292,
+    "value_cr": 1769.8340248779996,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "VIJAYANAGARA",
+    "month": "2026-10-01",
+    "volume_mn": 10.654321,
+    "value_cr": 1476.879948959,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "KOPPAL",
+    "month": "2026-10-01",
+    "volume_mn": 10.466229,
+    "value_cr": 1454.1694410590005,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "UTTARA KANNADA",
+    "month": "2026-10-01",
+    "volume_mn": 10.404816,
+    "value_cr": 1479.3954324550007,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "HAVERI",
+    "month": "2026-10-01",
+    "volume_mn": 8.810198,
+    "value_cr": 1235.54651097,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "KODAGU",
+    "month": "2026-10-01",
+    "volume_mn": 6.898219,
+    "value_cr": 1119.0991114389997,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "YADGIR",
+    "month": "2026-10-01",
+    "volume_mn": 6.33194,
+    "value_cr": 932.709654348,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "GADAG",
+    "month": "2026-10-01",
+    "volume_mn": 6.31095,
+    "value_cr": 844.8077775699998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "KARNATAKA",
+    "district": "CHAMARAJANAGARA",
+    "month": "2026-10-01",
+    "volume_mn": 6.004131,
+    "value_cr": 991.0122744459998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "CHENNAI",
+    "month": "2026-10-01",
+    "volume_mn": 226.487048,
+    "value_cr": 31377.014564954,
+    "volume_share_pct": 0.89,
+    "value_share_pct": 1.0
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "COIMBATORE",
+    "month": "2026-10-01",
+    "volume_mn": 95.186583,
+    "value_cr": 13687.092806505001,
+    "volume_share_pct": 0.37,
+    "value_share_pct": 0.43
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "CHENGALPATTU",
+    "month": "2026-10-01",
+    "volume_mn": 94.332798,
+    "value_cr": 12195.446032332995,
+    "volume_share_pct": 0.37,
+    "value_share_pct": 0.39
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "TIRUVALLUR",
+    "month": "2026-10-01",
+    "volume_mn": 53.756186,
+    "value_cr": 7506.353726325,
+    "volume_share_pct": 0.21,
+    "value_share_pct": 0.24
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "TIRUPPUR",
+    "month": "2026-10-01",
+    "volume_mn": 45.236205,
+    "value_cr": 6260.815334799,
+    "volume_share_pct": 0.18,
+    "value_share_pct": 0.2
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "KANCHEEPURAM",
+    "month": "2026-10-01",
+    "volume_mn": 34.920045,
+    "value_cr": 4802.306316576998,
+    "volume_share_pct": 0.14,
+    "value_share_pct": 0.15
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "SALEM",
+    "month": "2026-10-01",
+    "volume_mn": 34.000746,
+    "value_cr": 5815.517312351998,
+    "volume_share_pct": 0.13,
+    "value_share_pct": 0.18
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "KRISHNAGIRI",
+    "month": "2026-10-01",
+    "volume_mn": 32.382469,
+    "value_cr": 5132.718393610001,
+    "volume_share_pct": 0.13,
+    "value_share_pct": 0.16
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "MADURAI",
+    "month": "2026-10-01",
+    "volume_mn": 32.13506,
+    "value_cr": 5611.9870979470015,
+    "volume_share_pct": 0.13,
+    "value_share_pct": 0.18
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "TIRUCHIRAPPALLI",
+    "month": "2026-10-01",
+    "volume_mn": 27.882126,
+    "value_cr": 4530.349615648,
+    "volume_share_pct": 0.11,
+    "value_share_pct": 0.14
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "ERODE",
+    "month": "2026-10-01",
+    "volume_mn": 22.362719,
+    "value_cr": 3625.6715455089998,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "THANJAVUR",
+    "month": "2026-10-01",
+    "volume_mn": 18.426504,
+    "value_cr": 3148.387400450001,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "CUDDALORE",
+    "month": "2026-10-01",
+    "volume_mn": 17.723679,
+    "value_cr": 2793.832272759,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.09
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "VELLORE",
+    "month": "2026-10-01",
+    "volume_mn": 16.572805,
+    "value_cr": 2407.2159464970005,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "DINDIGUL",
+    "month": "2026-10-01",
+    "volume_mn": 15.558773,
+    "value_cr": 2787.139372758001,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.09
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "TIRUNELVELI",
+    "month": "2026-10-01",
+    "volume_mn": 15.549147,
+    "value_cr": 2486.966365539001,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "KANNIYAKUMARI",
+    "month": "2026-10-01",
+    "volume_mn": 15.213037,
+    "value_cr": 2905.9615164380025,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.09
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "THOOTHUKUDI",
+    "month": "2026-10-01",
+    "volume_mn": 15.184635,
+    "value_cr": 2360.4257503040017,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "NAMAKKAL",
+    "month": "2026-10-01",
+    "volume_mn": 14.766325,
+    "value_cr": 2583.641980281999,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "TIRUVANNAMALAI",
+    "month": "2026-10-01",
+    "volume_mn": 14.584423,
+    "value_cr": 2268.516355796001,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "VILUPPURAM",
+    "month": "2026-10-01",
+    "volume_mn": 13.649797,
+    "value_cr": 2061.1003249270007,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "VIRUDHUNAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 12.569979,
+    "value_cr": 2310.8367454050012,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "DHARMAPURI",
+    "month": "2026-10-01",
+    "volume_mn": 12.376753,
+    "value_cr": 2209.938091545001,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "TIRUPATHUR",
+    "month": "2026-10-01",
+    "volume_mn": 10.13338,
+    "value_cr": 1528.9037423050004,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "RANIPET",
+    "month": "2026-10-01",
+    "volume_mn": 9.897921,
+    "value_cr": 1517.2337800320008,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "PUDUKKOTTAI",
+    "month": "2026-10-01",
+    "volume_mn": 9.086391,
+    "value_cr": 1597.9581664190002,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "SIVAGANGA",
+    "month": "2026-10-01",
+    "volume_mn": 8.641078,
+    "value_cr": 1515.4250691180005,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "KARUR",
+    "month": "2026-10-01",
+    "volume_mn": 8.461207,
+    "value_cr": 1477.8102769300008,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "TENKASI",
+    "month": "2026-10-01",
+    "volume_mn": 8.33422,
+    "value_cr": 1411.0680345660007,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "KALLAKURICHI",
+    "month": "2026-10-01",
+    "volume_mn": 8.197607,
+    "value_cr": 1306.1544918120005,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "RAMANATHAPURAM",
+    "month": "2026-10-01",
+    "volume_mn": 8.173145,
+    "value_cr": 1452.6926473810006,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "THENI",
+    "month": "2026-10-01",
+    "volume_mn": 7.86278,
+    "value_cr": 1499.4939628340003,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "THE NILGIRIS",
+    "month": "2026-10-01",
+    "volume_mn": 6.85702,
+    "value_cr": 1083.6468429199997,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "THIRUVARUR",
+    "month": "2026-10-01",
+    "volume_mn": 6.596046,
+    "value_cr": 1109.7039453820003,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "MAYILADUTHURAI",
+    "month": "2026-10-01",
+    "volume_mn": 5.239475,
+    "value_cr": 866.9364869200002,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "ARIYALUR",
+    "month": "2026-10-01",
+    "volume_mn": 4.384988,
+    "value_cr": 719.6453332649996,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "NAGAPATTINAM",
+    "month": "2026-10-01",
+    "volume_mn": 3.94363,
+    "value_cr": 639.291505703,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "TAMIL NADU",
+    "district": "PERAMBALUR",
+    "month": "2026-10-01",
+    "volume_mn": 3.675932,
+    "value_cr": 607.7274915899999,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "TELANGANA",
+    "district": "RANGA REDDY",
+    "month": "2026-10-01",
+    "volume_mn": 230.424195,
+    "value_cr": 34666.754408582,
+    "volume_share_pct": 0.9,
+    "value_share_pct": 1.1
+  },
+  {
+    "state": "TELANGANA",
+    "district": "MEDCHAL-MALKAJGIRI",
+    "month": "2026-10-01",
+    "volume_mn": 214.190812,
+    "value_cr": 31311.722362369994,
+    "volume_share_pct": 0.84,
+    "value_share_pct": 0.99
+  },
+  {
+    "state": "TELANGANA",
+    "district": "HYDERABAD",
+    "month": "2026-10-01",
+    "volume_mn": 182.051084,
+    "value_cr": 25000.232031845993,
+    "volume_share_pct": 0.71,
+    "value_share_pct": 0.79
+  },
+  {
+    "state": "TELANGANA",
+    "district": "SANGAREDDY",
+    "month": "2026-10-01",
+    "volume_mn": 47.44114,
+    "value_cr": 7074.054885043,
+    "volume_share_pct": 0.19,
+    "value_share_pct": 0.22
+  },
+  {
+    "state": "TELANGANA",
+    "district": "NALGONDA",
+    "month": "2026-10-01",
+    "volume_mn": 20.615151,
+    "value_cr": 3626.613746257003,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.12
+  },
+  {
+    "state": "TELANGANA",
+    "district": "HANUMAKONDA",
+    "month": "2026-10-01",
+    "volume_mn": 19.963069,
+    "value_cr": 3186.1323131980007,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "TELANGANA",
+    "district": "KHAMMAM",
+    "month": "2026-10-01",
+    "volume_mn": 19.424531,
+    "value_cr": 3131.686141662001,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "TELANGANA",
+    "district": "NIZAMABAD",
+    "month": "2026-10-01",
+    "volume_mn": 19.009775,
+    "value_cr": 3495.8414784220017,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "TELANGANA",
+    "district": "KARIMNAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 18.709379,
+    "value_cr": 3170.9347108930015,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "TELANGANA",
+    "district": "SIDDIPET",
+    "month": "2026-10-01",
+    "volume_mn": 14.581142,
+    "value_cr": 2509.7403553880017,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "TELANGANA",
+    "district": "BHADRADRI KOTHAGUDEM",
+    "month": "2026-10-01",
+    "volume_mn": 13.597954,
+    "value_cr": 2079.402255419,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "TELANGANA",
+    "district": "MAHBUBNAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 13.475187,
+    "value_cr": 2091.8290577850003,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "TELANGANA",
+    "district": "WARANGAL",
+    "month": "2026-10-01",
+    "volume_mn": 12.931679,
+    "value_cr": 2167.1899587630014,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "TELANGANA",
+    "district": "YADADRI BHUVANAGIRI",
+    "month": "2026-10-01",
+    "volume_mn": 11.986325,
+    "value_cr": 2051.297294262001,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "TELANGANA",
+    "district": "SURYAPET",
+    "month": "2026-10-01",
+    "volume_mn": 11.839843,
+    "value_cr": 2148.1007669620003,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "TELANGANA",
+    "district": "MANCHERIAL",
+    "month": "2026-10-01",
+    "volume_mn": 11.130772,
+    "value_cr": 1748.982381053001,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "TELANGANA",
+    "district": "PEDDAPALLI",
+    "month": "2026-10-01",
+    "volume_mn": 10.3816,
+    "value_cr": 1653.8201401480005,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "TELANGANA",
+    "district": "JAGTIAL",
+    "month": "2026-10-01",
+    "volume_mn": 9.404723,
+    "value_cr": 1785.401174583001,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "TELANGANA",
+    "district": "VIKARABAD",
+    "month": "2026-10-01",
+    "volume_mn": 8.917183,
+    "value_cr": 1356.1031649890006,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "TELANGANA",
+    "district": "MEDAK",
+    "month": "2026-10-01",
+    "volume_mn": 8.679951,
+    "value_cr": 1291.9195443280005,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "TELANGANA",
+    "district": "KAMAREDDY",
+    "month": "2026-10-01",
+    "volume_mn": 8.321185,
+    "value_cr": 1418.6680358450008,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "TELANGANA",
+    "district": "NAGARKURNOOL",
+    "month": "2026-10-01",
+    "volume_mn": 7.714885,
+    "value_cr": 1345.0656222460004,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "TELANGANA",
+    "district": "MAHABUBABAD",
+    "month": "2026-10-01",
+    "volume_mn": 6.718725,
+    "value_cr": 1060.9152735240004,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "TELANGANA",
+    "district": "NIRMAL",
+    "month": "2026-10-01",
+    "volume_mn": 6.285197,
+    "value_cr": 1137.571703642,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "TELANGANA",
+    "district": "RAJANNA SIRCILLA",
+    "month": "2026-10-01",
+    "volume_mn": 5.985028,
+    "value_cr": 1107.1687079610003,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "TELANGANA",
+    "district": "JANGAON",
+    "month": "2026-10-01",
+    "volume_mn": 5.855327,
+    "value_cr": 1007.9487071110001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "TELANGANA",
+    "district": "ADILABAD",
+    "month": "2026-10-01",
+    "volume_mn": 5.796449,
+    "value_cr": 831.4251684429998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "TELANGANA",
+    "district": "WANAPARTHY",
+    "month": "2026-10-01",
+    "volume_mn": 5.295936,
+    "value_cr": 872.1619714030003,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "TELANGANA",
+    "district": "JOGULAMBA GADWAL",
+    "month": "2026-10-01",
+    "volume_mn": 4.782957,
+    "value_cr": 783.2544536850005,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "TELANGANA",
+    "district": "JAYASHANKAR BHUPALPALLI",
+    "month": "2026-10-01",
+    "volume_mn": 4.102529,
+    "value_cr": 677.3248196099998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "TELANGANA",
+    "district": "NARAYANPET",
+    "month": "2026-10-01",
+    "volume_mn": 3.892453,
+    "value_cr": 672.4191995809999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "TELANGANA",
+    "district": "KUMURAM BHEEM",
+    "month": "2026-10-01",
+    "volume_mn": 3.663667,
+    "value_cr": 465.0176876459998,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "TELANGANA",
+    "district": "MULUGU",
+    "month": "2026-10-01",
+    "volume_mn": 2.611759,
+    "value_cr": 422.290773657,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "VISAKHAPATNAM",
+    "month": "2026-10-01",
+    "volume_mn": 64.435562,
+    "value_cr": 9811.641007260005,
+    "volume_share_pct": 0.25,
+    "value_share_pct": 0.31
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "TIRUPATI",
+    "month": "2026-10-01",
+    "volume_mn": 50.09685,
+    "value_cr": 7607.6854761820005,
+    "volume_share_pct": 0.2,
+    "value_share_pct": 0.24
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "NTR",
+    "month": "2026-10-01",
+    "volume_mn": 47.671195,
+    "value_cr": 7326.559927350001,
+    "volume_share_pct": 0.19,
+    "value_share_pct": 0.23
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "GUNTUR",
+    "month": "2026-10-01",
+    "volume_mn": 45.451945,
+    "value_cr": 7099.280367496998,
+    "volume_share_pct": 0.18,
+    "value_share_pct": 0.23
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "SRI POTTI SRIRAMULU NELLORE",
+    "month": "2026-10-01",
+    "volume_mn": 35.4265,
+    "value_cr": 6449.973140315,
+    "volume_share_pct": 0.14,
+    "value_share_pct": 0.2
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "ANANTHAPURAMU",
+    "month": "2026-10-01",
+    "volume_mn": 29.552306,
+    "value_cr": 4787.9865127990015,
+    "volume_share_pct": 0.12,
+    "value_share_pct": 0.15
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "KAKINADA",
+    "month": "2026-10-01",
+    "volume_mn": 28.584017,
+    "value_cr": 4466.695293621002,
+    "volume_share_pct": 0.11,
+    "value_share_pct": 0.14
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "EAST GODAVARI",
+    "month": "2026-10-01",
+    "volume_mn": 27.047135,
+    "value_cr": 4547.026488171001,
+    "volume_share_pct": 0.11,
+    "value_share_pct": 0.14
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "PRAKASAM",
+    "month": "2026-10-01",
+    "volume_mn": 26.526651,
+    "value_cr": 4744.504708273001,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.15
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "Y.S.R.",
+    "month": "2026-10-01",
+    "volume_mn": 25.357699,
+    "value_cr": 4729.591186093002,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.15
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "KURNOOL",
+    "month": "2026-10-01",
+    "volume_mn": 25.155955,
+    "value_cr": 3837.401704365,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.12
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "KRISHNA",
+    "month": "2026-10-01",
+    "volume_mn": 24.962132,
+    "value_cr": 4066.087730118002,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.13
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "ELURU",
+    "month": "2026-10-01",
+    "volume_mn": 24.665129,
+    "value_cr": 4086.652864705002,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.13
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "WEST GODAVARI",
+    "month": "2026-10-01",
+    "volume_mn": 21.770191,
+    "value_cr": 3747.197381382,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.12
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "CHITTOOR",
+    "month": "2026-10-01",
+    "volume_mn": 20.559182,
+    "value_cr": 3454.419673243,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "PALNADU",
+    "month": "2026-10-01",
+    "volume_mn": 20.369364,
+    "value_cr": 3600.094196819001,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "ANNAMAYYA",
+    "month": "2026-10-01",
+    "volume_mn": 19.756572,
+    "value_cr": 3569.161857103,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "VIZIANAGARAM",
+    "month": "2026-10-01",
+    "volume_mn": 18.734379,
+    "value_cr": 3025.2013300830013,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "NANDYAL",
+    "month": "2026-10-01",
+    "volume_mn": 18.471301,
+    "value_cr": 3037.7791624960023,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "SRIKAKULAM",
+    "month": "2026-10-01",
+    "volume_mn": 18.275519,
+    "value_cr": 3086.694882011001,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "ANAKAPALLI",
+    "month": "2026-10-01",
+    "volume_mn": 18.209119,
+    "value_cr": 3038.976757229003,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "SRI SATHYA SAI",
+    "month": "2026-10-01",
+    "volume_mn": 17.889036,
+    "value_cr": 2943.0480689710016,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.09
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "DR. B.R. AMBEDKAR KONASEEMA",
+    "month": "2026-10-01",
+    "volume_mn": 15.52786,
+    "value_cr": 2625.581157963001,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "BAPATLA",
+    "month": "2026-10-01",
+    "volume_mn": 15.244618,
+    "value_cr": 2591.8639027470012,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "ALLURI SITARAMA RAJU",
+    "month": "2026-10-01",
+    "volume_mn": 5.09291,
+    "value_cr": 698.6376504259998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ANDHRA PRADESH",
+    "district": "PARVATHIPURAM MANYAM",
+    "month": "2026-10-01",
+    "volume_mn": 4.950916,
+    "value_cr": 818.9565640709999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "GUJARAT",
+    "district": "AHMADABAD",
+    "month": "2026-10-01",
+    "volume_mn": 162.991542,
+    "value_cr": 24281.168037459007,
+    "volume_share_pct": 0.64,
+    "value_share_pct": 0.77
+  },
+  {
+    "state": "GUJARAT",
+    "district": "SURAT",
+    "month": "2026-10-01",
+    "volume_mn": 123.386325,
+    "value_cr": 18744.826653296997,
+    "volume_share_pct": 0.48,
+    "value_share_pct": 0.59
+  },
+  {
+    "state": "GUJARAT",
+    "district": "VADODARA",
+    "month": "2026-10-01",
+    "volume_mn": 68.327965,
+    "value_cr": 8528.910992878,
+    "volume_share_pct": 0.27,
+    "value_share_pct": 0.27
+  },
+  {
+    "state": "GUJARAT",
+    "district": "KACHCHH",
+    "month": "2026-10-01",
+    "volume_mn": 29.453819,
+    "value_cr": 4321.867958239999,
+    "volume_share_pct": 0.12,
+    "value_share_pct": 0.14
+  },
+  {
+    "state": "GUJARAT",
+    "district": "GANDHINAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 28.945617,
+    "value_cr": 3932.8217914449997,
+    "volume_share_pct": 0.11,
+    "value_share_pct": 0.12
+  },
+  {
+    "state": "GUJARAT",
+    "district": "RAJKOT",
+    "month": "2026-10-01",
+    "volume_mn": 27.180555,
+    "value_cr": 5331.598759413001,
+    "volume_share_pct": 0.11,
+    "value_share_pct": 0.17
+  },
+  {
+    "state": "GUJARAT",
+    "district": "BHARUCH",
+    "month": "2026-10-01",
+    "volume_mn": 25.806954,
+    "value_cr": 3119.6495496570005,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "GUJARAT",
+    "district": "VALSAD",
+    "month": "2026-10-01",
+    "volume_mn": 24.133933,
+    "value_cr": 3029.1758917780007,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "GUJARAT",
+    "district": "BANAS KANTHA",
+    "month": "2026-10-01",
+    "volume_mn": 19.097194,
+    "value_cr": 3100.2458662230006,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "GUJARAT",
+    "district": "ANAND",
+    "month": "2026-10-01",
+    "volume_mn": 15.270778,
+    "value_cr": 2117.809974211,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "GUJARAT",
+    "district": "MAHESANA",
+    "month": "2026-10-01",
+    "volume_mn": 14.757726,
+    "value_cr": 2373.9645869640003,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "GUJARAT",
+    "district": "JAMNAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 13.855157,
+    "value_cr": 2085.080101662,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "GUJARAT",
+    "district": "KHEDA",
+    "month": "2026-10-01",
+    "volume_mn": 11.185792,
+    "value_cr": 1528.2181066679993,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "GUJARAT",
+    "district": "BHAVNAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 10.391744,
+    "value_cr": 2224.9312729260005,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "GUJARAT",
+    "district": "PANCH MAHALS",
+    "month": "2026-10-01",
+    "volume_mn": 9.350393,
+    "value_cr": 1118.9787752510001,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "GUJARAT",
+    "district": "NAVSARI",
+    "month": "2026-10-01",
+    "volume_mn": 9.110314,
+    "value_cr": 1282.3380209760003,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "GUJARAT",
+    "district": "SABAR KANTHA",
+    "month": "2026-10-01",
+    "volume_mn": 8.21087,
+    "value_cr": 1217.680177446,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "GUJARAT",
+    "district": "MORBI",
+    "month": "2026-10-01",
+    "volume_mn": 6.884893,
+    "value_cr": 1325.711645014,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "GUJARAT",
+    "district": "PATAN",
+    "month": "2026-10-01",
+    "volume_mn": 6.613219,
+    "value_cr": 1023.5589818110003,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "GUJARAT",
+    "district": "SURENDRANAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 6.404844,
+    "value_cr": 1228.8816155709992,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "GUJARAT",
+    "district": "DAHOD",
+    "month": "2026-10-01",
+    "volume_mn": 5.864357,
+    "value_cr": 738.9700484929997,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "GUJARAT",
+    "district": "JUNAGADH",
+    "month": "2026-10-01",
+    "volume_mn": 5.265912,
+    "value_cr": 1081.0648519210001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "GUJARAT",
+    "district": "ARVALLI",
+    "month": "2026-10-01",
+    "volume_mn": 5.063122,
+    "value_cr": 702.960748278,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "GUJARAT",
+    "district": "GIR SOMNATH",
+    "month": "2026-10-01",
+    "volume_mn": 4.601038,
+    "value_cr": 903.6269250049997,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "GUJARAT",
+    "district": "AMRELI",
+    "month": "2026-10-01",
+    "volume_mn": 3.946052,
+    "value_cr": 773.6618998060002,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "GUJARAT",
+    "district": "TAPI",
+    "month": "2026-10-01",
+    "volume_mn": 3.720289,
+    "value_cr": 434.7848374229999,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "GUJARAT",
+    "district": "DEVBHUMI DWARKA",
+    "month": "2026-10-01",
+    "volume_mn": 3.706182,
+    "value_cr": 657.4924134929998,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "GUJARAT",
+    "district": "MAHISAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 3.468327,
+    "value_cr": 439.52806778200005,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "GUJARAT",
+    "district": "BOTAD",
+    "month": "2026-10-01",
+    "volume_mn": 2.895975,
+    "value_cr": 539.1306949180002,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "GUJARAT",
+    "district": "NARMADA",
+    "month": "2026-10-01",
+    "volume_mn": 2.376892,
+    "value_cr": 272.5632423569999,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "GUJARAT",
+    "district": "CHHOTAUDEPUR",
+    "month": "2026-10-01",
+    "volume_mn": 2.217571,
+    "value_cr": 300.584029805,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "GUJARAT",
+    "district": "PORBANDAR",
+    "month": "2026-10-01",
+    "volume_mn": 1.973674,
+    "value_cr": 436.4991625349999,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "GUJARAT",
+    "district": "DANGS",
+    "month": "2026-10-01",
+    "volume_mn": 0.671326,
+    "value_cr": 68.27121051800006,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "JAIPUR",
+    "month": "2026-10-01",
+    "volume_mn": 177.61957,
+    "value_cr": 23341.61948369399,
+    "volume_share_pct": 0.7,
+    "value_share_pct": 0.74
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "JODHPUR",
+    "month": "2026-10-01",
+    "volume_mn": 34.240349,
+    "value_cr": 5113.116169104999,
+    "volume_share_pct": 0.13,
+    "value_share_pct": 0.16
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "UDAIPUR",
+    "month": "2026-10-01",
+    "volume_mn": 28.296607,
+    "value_cr": 3725.5819528980005,
+    "volume_share_pct": 0.11,
+    "value_share_pct": 0.12
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "KOTA",
+    "month": "2026-10-01",
+    "volume_mn": 24.040123,
+    "value_cr": 3016.6526364170018,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "AJMER",
+    "month": "2026-10-01",
+    "volume_mn": 22.617294,
+    "value_cr": 3560.202673187,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "SIKAR",
+    "month": "2026-10-01",
+    "volume_mn": 20.851786,
+    "value_cr": 3562.8681242430025,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "BHILWARA",
+    "month": "2026-10-01",
+    "volume_mn": 20.775424,
+    "value_cr": 3080.433464349999,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "BIKANER",
+    "month": "2026-10-01",
+    "volume_mn": 17.138854,
+    "value_cr": 2675.7847490080007,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "ALWAR",
+    "month": "2026-10-01",
+    "volume_mn": 16.541559,
+    "value_cr": 2129.2512280100004,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "KHAIRTHAL-TIJARA",
+    "month": "2026-10-01",
+    "volume_mn": 15.332883,
+    "value_cr": 1854.3691100199994,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "GANGANAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 15.109332,
+    "value_cr": 2338.610286259,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "JHUNJHUNU",
+    "month": "2026-10-01",
+    "volume_mn": 12.389338,
+    "value_cr": 2289.012441994,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "DAUSA",
+    "month": "2026-10-01",
+    "volume_mn": 11.637468,
+    "value_cr": 1473.4307366880005,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "KOTPUTLI-BEHROR",
+    "month": "2026-10-01",
+    "volume_mn": 11.524333,
+    "value_cr": 1811.0129166310005,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "CHITTAURGARH",
+    "month": "2026-10-01",
+    "volume_mn": 11.280169,
+    "value_cr": 1603.9653883710002,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "PALI",
+    "month": "2026-10-01",
+    "volume_mn": 10.083243,
+    "value_cr": 1503.6657805540003,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "BARMER",
+    "month": "2026-10-01",
+    "volume_mn": 9.658692,
+    "value_cr": 1433.629186107,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "CHURU",
+    "month": "2026-10-01",
+    "volume_mn": 9.602849,
+    "value_cr": 1719.0487099840004,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "HANUMANGARH",
+    "month": "2026-10-01",
+    "volume_mn": 9.452768,
+    "value_cr": 1634.666919216001,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "NAGAUR",
+    "month": "2026-10-01",
+    "volume_mn": 8.55811,
+    "value_cr": 1481.1408823860002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "BHARATPUR",
+    "month": "2026-10-01",
+    "volume_mn": 8.517141,
+    "value_cr": 1049.4813765660003,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "DIDWANA-KUCHAMAN",
+    "month": "2026-10-01",
+    "volume_mn": 8.154335,
+    "value_cr": 1489.9459556360005,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "BEAWAR",
+    "month": "2026-10-01",
+    "volume_mn": 8.02317,
+    "value_cr": 1257.7879617550002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "JALOR",
+    "month": "2026-10-01",
+    "volume_mn": 7.934629,
+    "value_cr": 1313.2897992720004,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "TONK",
+    "month": "2026-10-01",
+    "volume_mn": 7.89859,
+    "value_cr": 1064.8939653710004,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "RAJSAMAND",
+    "month": "2026-10-01",
+    "volume_mn": 7.604287,
+    "value_cr": 1135.1753304529998,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "SAWAI MADHOPUR",
+    "month": "2026-10-01",
+    "volume_mn": 7.182142,
+    "value_cr": 911.0206080320004,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "KARAULI",
+    "month": "2026-10-01",
+    "volume_mn": 6.995046,
+    "value_cr": 846.1471562320003,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "JHALAWAR",
+    "month": "2026-10-01",
+    "volume_mn": 6.994084,
+    "value_cr": 909.9111818660002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "JAISALMER",
+    "month": "2026-10-01",
+    "volume_mn": 6.987116,
+    "value_cr": 997.3171694880003,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "BANSWARA",
+    "month": "2026-10-01",
+    "volume_mn": 6.127739,
+    "value_cr": 777.6701721589998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "DHAULPUR",
+    "month": "2026-10-01",
+    "volume_mn": 5.820605,
+    "value_cr": 713.7419244360001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "SIROHI",
+    "month": "2026-10-01",
+    "volume_mn": 5.735366,
+    "value_cr": 808.810394134,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "BALOTRA",
+    "month": "2026-10-01",
+    "volume_mn": 5.611693,
+    "value_cr": 889.1381912830002,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "BUNDI",
+    "month": "2026-10-01",
+    "volume_mn": 5.423933,
+    "value_cr": 711.1046104249998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "BARAN",
+    "month": "2026-10-01",
+    "volume_mn": 4.937835,
+    "value_cr": 647.5475303199999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "DUNGARPUR",
+    "month": "2026-10-01",
+    "volume_mn": 4.846587,
+    "value_cr": 665.1314264490002,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "DEEG",
+    "month": "2026-10-01",
+    "volume_mn": 4.739024,
+    "value_cr": 570.7424767670001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "PHALODI",
+    "month": "2026-10-01",
+    "volume_mn": 4.371902,
+    "value_cr": 696.5851132469999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "PRATAPGARH",
+    "month": "2026-10-01",
+    "volume_mn": 2.941287,
+    "value_cr": 394.5308205659998,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "RAJASTHAN",
+    "district": "SALUMBAR",
+    "month": "2026-10-01",
+    "volume_mn": 1.955156,
+    "value_cr": 274.97677302099993,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "DELHI",
+    "district": "WEST",
+    "month": "2026-10-01",
+    "volume_mn": 81.871306,
+    "value_cr": 10901.344317874997,
+    "volume_share_pct": 0.32,
+    "value_share_pct": 0.35
+  },
+  {
+    "state": "DELHI",
+    "district": "SOUTH EAST",
+    "month": "2026-10-01",
+    "volume_mn": 81.360903,
+    "value_cr": 8864.834604307,
+    "volume_share_pct": 0.32,
+    "value_share_pct": 0.28
+  },
+  {
+    "state": "DELHI",
+    "district": "CENTRAL",
+    "month": "2026-10-01",
+    "volume_mn": 64.390246,
+    "value_cr": 8830.954295256004,
+    "volume_share_pct": 0.25,
+    "value_share_pct": 0.28
+  },
+  {
+    "state": "DELHI",
+    "district": "NEW DELHI",
+    "month": "2026-10-01",
+    "volume_mn": 60.554818,
+    "value_cr": 6784.620214521002,
+    "volume_share_pct": 0.24,
+    "value_share_pct": 0.22
+  },
+  {
+    "state": "DELHI",
+    "district": "SOUTH",
+    "month": "2026-10-01",
+    "volume_mn": 55.169158,
+    "value_cr": 6041.016834650001,
+    "volume_share_pct": 0.22,
+    "value_share_pct": 0.19
+  },
+  {
+    "state": "DELHI",
+    "district": "SOUTH WEST",
+    "month": "2026-10-01",
+    "volume_mn": 54.499232,
+    "value_cr": 6485.498574290002,
+    "volume_share_pct": 0.21,
+    "value_share_pct": 0.21
+  },
+  {
+    "state": "DELHI",
+    "district": "EAST",
+    "month": "2026-10-01",
+    "volume_mn": 53.003764,
+    "value_cr": 9923.810138099003,
+    "volume_share_pct": 0.21,
+    "value_share_pct": 0.31
+  },
+  {
+    "state": "DELHI",
+    "district": "NORTH WEST",
+    "month": "2026-10-01",
+    "volume_mn": 46.531205,
+    "value_cr": 6437.959766120002,
+    "volume_share_pct": 0.18,
+    "value_share_pct": 0.2
+  },
+  {
+    "state": "DELHI",
+    "district": "NORTH",
+    "month": "2026-10-01",
+    "volume_mn": 44.324497,
+    "value_cr": 5851.5022300810015,
+    "volume_share_pct": 0.17,
+    "value_share_pct": 0.19
+  },
+  {
+    "state": "DELHI",
+    "district": "SHAHDARA",
+    "month": "2026-10-01",
+    "volume_mn": 32.574629,
+    "value_cr": 4771.280408421998,
+    "volume_share_pct": 0.13,
+    "value_share_pct": 0.15
+  },
+  {
+    "state": "DELHI",
+    "district": "NORTH EAST",
+    "month": "2026-10-01",
+    "volume_mn": 19.734592,
+    "value_cr": 2653.0738708500003,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "DELHI",
+    "district": "NAZUL",
+    "month": "2026-10-01",
+    "volume_mn": 3.527888,
+    "value_cr": 437.664406248,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "NORTH TWENTY-FOUR PARGANAS",
+    "month": "2026-10-01",
+    "volume_mn": 106.386532,
+    "value_cr": 13254.200132754,
+    "volume_share_pct": 0.42,
+    "value_share_pct": 0.42
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "KOLKATA",
+    "month": "2026-10-01",
+    "volume_mn": 90.694857,
+    "value_cr": 12006.740261699997,
+    "volume_share_pct": 0.36,
+    "value_share_pct": 0.38
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "SOUTH 24PARGANAS",
+    "month": "2026-10-01",
+    "volume_mn": 38.454855,
+    "value_cr": 5311.033843879,
+    "volume_share_pct": 0.15,
+    "value_share_pct": 0.17
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "HAORA",
+    "month": "2026-10-01",
+    "volume_mn": 33.061344,
+    "value_cr": 4685.377292468001,
+    "volume_share_pct": 0.13,
+    "value_share_pct": 0.15
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "HUGLI",
+    "month": "2026-10-01",
+    "volume_mn": 29.038814,
+    "value_cr": 4043.084971632001,
+    "volume_share_pct": 0.11,
+    "value_share_pct": 0.13
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "MURSHIDABAD",
+    "month": "2026-10-01",
+    "volume_mn": 27.203196,
+    "value_cr": 4645.949929012997,
+    "volume_share_pct": 0.11,
+    "value_share_pct": 0.15
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "PASCHIM BARDDHAMAN",
+    "month": "2026-10-01",
+    "volume_mn": 26.59766,
+    "value_cr": 3225.2221955899995,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "NADIA",
+    "month": "2026-10-01",
+    "volume_mn": 25.521611,
+    "value_cr": 3811.4783672229996,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.12
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "PURBA MEDINIPUR",
+    "month": "2026-10-01",
+    "volume_mn": 24.895001,
+    "value_cr": 3810.0039103819986,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.12
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "PASCHIM MEDINIPUR",
+    "month": "2026-10-01",
+    "volume_mn": 24.389036,
+    "value_cr": 3149.5392079539997,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "MALDAH",
+    "month": "2026-10-01",
+    "volume_mn": 19.414778,
+    "value_cr": 3001.5025890350003,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "PURBA BARDDHAMAN",
+    "month": "2026-10-01",
+    "volume_mn": 18.561977,
+    "value_cr": 2646.7034557810007,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "DARJILING",
+    "month": "2026-10-01",
+    "volume_mn": 17.801753,
+    "value_cr": 2445.953784188,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "JALPAIGURI",
+    "month": "2026-10-01",
+    "volume_mn": 16.635745,
+    "value_cr": 2051.475728323,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "KOCH BIHAR",
+    "month": "2026-10-01",
+    "volume_mn": 13.185347,
+    "value_cr": 1546.467906707,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "BIRBHAM",
+    "month": "2026-10-01",
+    "volume_mn": 13.017766,
+    "value_cr": 1802.7376054789997,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "UTTAR DINAJPUR",
+    "month": "2026-10-01",
+    "volume_mn": 12.602521,
+    "value_cr": 1848.4133354590003,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "BANKURA",
+    "month": "2026-10-01",
+    "volume_mn": 12.212083,
+    "value_cr": 1473.0323808510009,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "PURULIYA",
+    "month": "2026-10-01",
+    "volume_mn": 9.709135,
+    "value_cr": 997.2223162109999,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "ALIPUR DUAR",
+    "month": "2026-10-01",
+    "volume_mn": 7.519369,
+    "value_cr": 919.4443223489995,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "DAKSHIN DINAJPUR",
+    "month": "2026-10-01",
+    "volume_mn": 5.474611,
+    "value_cr": 766.3926049919996,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "JHARGRAM",
+    "month": "2026-10-01",
+    "volume_mn": 3.745255,
+    "value_cr": 413.6701253419999,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "WEST BENGAL",
+    "district": "KALIMPONG",
+    "month": "2026-10-01",
+    "volume_mn": 1.787462,
+    "value_cr": 253.16390159600002,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "BIHAR",
+    "district": "PATNA",
+    "month": "2026-10-01",
+    "volume_mn": 85.367896,
+    "value_cr": 10235.30883882,
+    "volume_share_pct": 0.34,
+    "value_share_pct": 0.32
+  },
+  {
+    "state": "BIHAR",
+    "district": "MUZAFFARPUR",
+    "month": "2026-10-01",
+    "volume_mn": 28.952192,
+    "value_cr": 3829.191982100003,
+    "volume_share_pct": 0.11,
+    "value_share_pct": 0.12
+  },
+  {
+    "state": "BIHAR",
+    "district": "PURBA CHAMPARAN",
+    "month": "2026-10-01",
+    "volume_mn": 27.57063,
+    "value_cr": 3418.5815803800015,
+    "volume_share_pct": 0.11,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "BIHAR",
+    "district": "GAYA",
+    "month": "2026-10-01",
+    "volume_mn": 22.554274,
+    "value_cr": 2949.789796621001,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.09
+  },
+  {
+    "state": "BIHAR",
+    "district": "PASHCHIM CHAMPARAN",
+    "month": "2026-10-01",
+    "volume_mn": 20.667418,
+    "value_cr": 2391.3720783820013,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "BIHAR",
+    "district": "PURNIA",
+    "month": "2026-10-01",
+    "volume_mn": 18.141972,
+    "value_cr": 2404.7096009080005,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "BIHAR",
+    "district": "SAMASTIPUR",
+    "month": "2026-10-01",
+    "volume_mn": 17.896693,
+    "value_cr": 2437.9992990410005,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "BIHAR",
+    "district": "DARBHANGA",
+    "month": "2026-10-01",
+    "volume_mn": 17.466281,
+    "value_cr": 2286.4734835050012,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "BIHAR",
+    "district": "BHAGALPUR",
+    "month": "2026-10-01",
+    "volume_mn": 17.405931,
+    "value_cr": 2089.9846679030015,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "BIHAR",
+    "district": "SARAN",
+    "month": "2026-10-01",
+    "volume_mn": 16.85438,
+    "value_cr": 2133.258374442001,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "BIHAR",
+    "district": "MADHUBANI",
+    "month": "2026-10-01",
+    "volume_mn": 16.651795,
+    "value_cr": 2164.770473444001,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "BIHAR",
+    "district": "VAISHALI",
+    "month": "2026-10-01",
+    "volume_mn": 16.289718,
+    "value_cr": 2219.1523716360007,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "BIHAR",
+    "district": "KATIHAR",
+    "month": "2026-10-01",
+    "volume_mn": 15.059498,
+    "value_cr": 2099.169837148,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "BIHAR",
+    "district": "SIWAN",
+    "month": "2026-10-01",
+    "volume_mn": 14.37308,
+    "value_cr": 1972.0496495010018,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "BIHAR",
+    "district": "BEGUSARAI",
+    "month": "2026-10-01",
+    "volume_mn": 14.1803,
+    "value_cr": 1845.9743217380005,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "BIHAR",
+    "district": "ROHTAS",
+    "month": "2026-10-01",
+    "volume_mn": 14.089542,
+    "value_cr": 1828.7993441610013,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "BIHAR",
+    "district": "AURANGABAD",
+    "month": "2026-10-01",
+    "volume_mn": 12.484201,
+    "value_cr": 1435.5455387260006,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "BIHAR",
+    "district": "SITAMARHI",
+    "month": "2026-10-01",
+    "volume_mn": 12.443592,
+    "value_cr": 1645.7280280550008,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "BIHAR",
+    "district": "BHOJPUR",
+    "month": "2026-10-01",
+    "volume_mn": 12.253569,
+    "value_cr": 1544.1298056420007,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "BIHAR",
+    "district": "ARARIA",
+    "month": "2026-10-01",
+    "volume_mn": 12.186736,
+    "value_cr": 1567.1900805130012,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "BIHAR",
+    "district": "GOPALGANJ",
+    "month": "2026-10-01",
+    "volume_mn": 12.08417,
+    "value_cr": 1560.933135857001,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "BIHAR",
+    "district": "NALANDA",
+    "month": "2026-10-01",
+    "volume_mn": 11.832523,
+    "value_cr": 1587.9405416710001,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "BIHAR",
+    "district": "SUPAUL",
+    "month": "2026-10-01",
+    "volume_mn": 11.522791,
+    "value_cr": 1320.4058047400003,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "BIHAR",
+    "district": "SAHARSA",
+    "month": "2026-10-01",
+    "volume_mn": 9.136898,
+    "value_cr": 1050.5159210170007,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "BIHAR",
+    "district": "MADHEPURA",
+    "month": "2026-10-01",
+    "volume_mn": 9.007641,
+    "value_cr": 1108.6044860539998,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "BIHAR",
+    "district": "NAWADA",
+    "month": "2026-10-01",
+    "volume_mn": 8.126416,
+    "value_cr": 1121.722832542,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "BIHAR",
+    "district": "KISHANGANJ",
+    "month": "2026-10-01",
+    "volume_mn": 7.372812,
+    "value_cr": 1018.4182662650004,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "BIHAR",
+    "district": "BUXAR",
+    "month": "2026-10-01",
+    "volume_mn": 7.206094,
+    "value_cr": 953.8303809320001,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "BIHAR",
+    "district": "JAMUI",
+    "month": "2026-10-01",
+    "volume_mn": 7.128452,
+    "value_cr": 847.224082685,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "BIHAR",
+    "district": "KHAGARIA",
+    "month": "2026-10-01",
+    "volume_mn": 6.669809,
+    "value_cr": 869.753374959,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "BIHAR",
+    "district": "KAIMUR (BHABUA)",
+    "month": "2026-10-01",
+    "volume_mn": 6.27977,
+    "value_cr": 808.201227999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "BIHAR",
+    "district": "JEHANABAD",
+    "month": "2026-10-01",
+    "volume_mn": 6.173092,
+    "value_cr": 695.0911614940001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "BIHAR",
+    "district": "MUNGER",
+    "month": "2026-10-01",
+    "volume_mn": 6.125368,
+    "value_cr": 726.7456046550002,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "BIHAR",
+    "district": "BANKA",
+    "month": "2026-10-01",
+    "volume_mn": 6.016238,
+    "value_cr": 723.3737778919999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "BIHAR",
+    "district": "LAKHISARAI",
+    "month": "2026-10-01",
+    "volume_mn": 3.979764,
+    "value_cr": 507.4132122820002,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "BIHAR",
+    "district": "ARWAL",
+    "month": "2026-10-01",
+    "volume_mn": 3.281142,
+    "value_cr": 343.6439798189998,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "BIHAR",
+    "district": "SHEOHAR",
+    "month": "2026-10-01",
+    "volume_mn": 2.364927,
+    "value_cr": 298.7963572689999,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "BIHAR",
+    "district": "SHEIKHPURA",
+    "month": "2026-10-01",
+    "volume_mn": 2.309367,
+    "value_cr": 316.5856043049999,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "INDORE",
+    "month": "2026-10-01",
+    "volume_mn": 98.65422,
+    "value_cr": 12079.507509217003,
+    "volume_share_pct": 0.39,
+    "value_share_pct": 0.38
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "BHOPAL",
+    "month": "2026-10-01",
+    "volume_mn": 62.8252,
+    "value_cr": 6995.171874568003,
+    "volume_share_pct": 0.25,
+    "value_share_pct": 0.22
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "GWALIOR",
+    "month": "2026-10-01",
+    "volume_mn": 25.245647,
+    "value_cr": 3496.394357284002,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "JABALPUR",
+    "month": "2026-10-01",
+    "volume_mn": 23.039569,
+    "value_cr": 2997.2042775750015,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "UJJAIN",
+    "month": "2026-10-01",
+    "volume_mn": 20.673891,
+    "value_cr": 2732.551341543,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.09
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "DHAR",
+    "month": "2026-10-01",
+    "volume_mn": 14.728916,
+    "value_cr": 1928.4362398819997,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "DEWAS",
+    "month": "2026-10-01",
+    "volume_mn": 12.066599,
+    "value_cr": 1663.199772582,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "SAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 11.125089,
+    "value_cr": 1401.8531460990005,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "REWA",
+    "month": "2026-10-01",
+    "volume_mn": 10.542152,
+    "value_cr": 1305.372881932001,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "SEHORE",
+    "month": "2026-10-01",
+    "volume_mn": 9.694221,
+    "value_cr": 1212.0777747359996,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "RATLAM",
+    "month": "2026-10-01",
+    "volume_mn": 9.429286,
+    "value_cr": 1362.069063022,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "CHHINDWARA",
+    "month": "2026-10-01",
+    "volume_mn": 8.96815,
+    "value_cr": 1165.8494514950007,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "MORENA",
+    "month": "2026-10-01",
+    "volume_mn": 8.641043,
+    "value_cr": 1208.2924407080002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "NARMADAPURAM",
+    "month": "2026-10-01",
+    "volume_mn": 8.397308,
+    "value_cr": 1053.004502334,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "SATNA",
+    "month": "2026-10-01",
+    "volume_mn": 8.296055,
+    "value_cr": 1043.849182156,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "RAJGARH",
+    "month": "2026-10-01",
+    "volume_mn": 8.292664,
+    "value_cr": 1133.788866552,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "RAISEN",
+    "month": "2026-10-01",
+    "volume_mn": 8.218816,
+    "value_cr": 944.4681340510002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "MANDSAUR",
+    "month": "2026-10-01",
+    "volume_mn": 8.100662,
+    "value_cr": 1131.132233567,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "SINGRAULI",
+    "month": "2026-10-01",
+    "volume_mn": 8.005337,
+    "value_cr": 948.7290582079994,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "SHIVPURI",
+    "month": "2026-10-01",
+    "volume_mn": 7.845845,
+    "value_cr": 1031.554784672,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "KHARGONE",
+    "month": "2026-10-01",
+    "volume_mn": 7.75952,
+    "value_cr": 1206.397509276,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "CHHATARPUR",
+    "month": "2026-10-01",
+    "volume_mn": 7.342876,
+    "value_cr": 947.993639024,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "BALAGHAT",
+    "month": "2026-10-01",
+    "volume_mn": 7.191732,
+    "value_cr": 908.9301286089997,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "GUNA",
+    "month": "2026-10-01",
+    "volume_mn": 7.067298,
+    "value_cr": 893.4146837479996,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "VIDISHA",
+    "month": "2026-10-01",
+    "volume_mn": 7.065131,
+    "value_cr": 932.5499601789999,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "KHANDWA",
+    "month": "2026-10-01",
+    "volume_mn": 6.670331,
+    "value_cr": 848.596750937,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "BETUL",
+    "month": "2026-10-01",
+    "volume_mn": 6.638561,
+    "value_cr": 900.9145404320002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "BHIND",
+    "month": "2026-10-01",
+    "volume_mn": 6.094234,
+    "value_cr": 833.607148224,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "SEONI",
+    "month": "2026-10-01",
+    "volume_mn": 6.019913,
+    "value_cr": 763.9877004369998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "KATNI",
+    "month": "2026-10-01",
+    "volume_mn": 5.762254,
+    "value_cr": 734.1961842619999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "SHAHDOL",
+    "month": "2026-10-01",
+    "volume_mn": 5.349635,
+    "value_cr": 621.8554370299997,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "SHAJAPUR",
+    "month": "2026-10-01",
+    "volume_mn": 5.245341,
+    "value_cr": 773.960366227,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "NARSIMHAPUR",
+    "month": "2026-10-01",
+    "volume_mn": 5.206893,
+    "value_cr": 663.9380646029997,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "NEEMUCH",
+    "month": "2026-10-01",
+    "volume_mn": 5.094958,
+    "value_cr": 727.1624794239998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "SIDHI",
+    "month": "2026-10-01",
+    "volume_mn": 4.813695,
+    "value_cr": 570.115519464,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "BARWANI",
+    "month": "2026-10-01",
+    "volume_mn": 4.512401,
+    "value_cr": 633.8948445450001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "AGAR MALWA",
+    "month": "2026-10-01",
+    "volume_mn": 3.828758,
+    "value_cr": 502.72006120500004,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "DAMOH",
+    "month": "2026-10-01",
+    "volume_mn": 3.651455,
+    "value_cr": 493.78091339399987,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "ASHOKNAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 3.645721,
+    "value_cr": 455.92411323899984,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "ANUPPUR",
+    "month": "2026-10-01",
+    "volume_mn": 3.617342,
+    "value_cr": 384.8272402129998,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "BURHANPUR",
+    "month": "2026-10-01",
+    "volume_mn": 3.60693,
+    "value_cr": 513.1742048419998,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "MANDLA",
+    "month": "2026-10-01",
+    "volume_mn": 3.555686,
+    "value_cr": 429.4030834109997,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "JHABUA",
+    "month": "2026-10-01",
+    "volume_mn": 3.501267,
+    "value_cr": 450.7976171089998,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "TIKAMGARH",
+    "month": "2026-10-01",
+    "volume_mn": 3.256044,
+    "value_cr": 385.23952721399985,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "DATIA",
+    "month": "2026-10-01",
+    "volume_mn": 3.216089,
+    "value_cr": 431.87204621699993,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "PANNA",
+    "month": "2026-10-01",
+    "volume_mn": 3.067069,
+    "value_cr": 371.11958287399983,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "HARDA",
+    "month": "2026-10-01",
+    "volume_mn": 2.999303,
+    "value_cr": 420.9426102119997,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "MAIHAR",
+    "month": "2026-10-01",
+    "volume_mn": 2.920385,
+    "value_cr": 327.20318534600005,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "UMARIA",
+    "month": "2026-10-01",
+    "volume_mn": 2.293598,
+    "value_cr": 259.352424974,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "SHEOPUR",
+    "month": "2026-10-01",
+    "volume_mn": 2.125886,
+    "value_cr": 274.06121463799985,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "DINDORI",
+    "month": "2026-10-01",
+    "volume_mn": 1.931712,
+    "value_cr": 219.63237574999997,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "MAUGANJ",
+    "month": "2026-10-01",
+    "volume_mn": 1.895932,
+    "value_cr": 244.877243598,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "PANDHURNA",
+    "month": "2026-10-01",
+    "volume_mn": 1.582698,
+    "value_cr": 225.08450909000007,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "ALIRAJPUR",
+    "month": "2026-10-01",
+    "volume_mn": 1.488644,
+    "value_cr": 202.03811706700012,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MADHYA PRADESH",
+    "district": "NIWARI",
+    "month": "2026-10-01",
+    "volume_mn": 1.413587,
+    "value_cr": 175.16262975500007,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "KERALA",
+    "district": "ERNAKULAM",
+    "month": "2026-10-01",
+    "volume_mn": 104.214262,
+    "value_cr": 13298.675964583997,
+    "volume_share_pct": 0.41,
+    "value_share_pct": 0.42
+  },
+  {
+    "state": "KERALA",
+    "district": "THIRUVANANTHAPURAM",
+    "month": "2026-10-01",
+    "volume_mn": 60.922474,
+    "value_cr": 8165.132723728001,
+    "volume_share_pct": 0.24,
+    "value_share_pct": 0.26
+  },
+  {
+    "state": "KERALA",
+    "district": "KOZHIKODE",
+    "month": "2026-10-01",
+    "volume_mn": 53.815265,
+    "value_cr": 6775.196474160002,
+    "volume_share_pct": 0.21,
+    "value_share_pct": 0.21
+  },
+  {
+    "state": "KERALA",
+    "district": "MALAPPURAM",
+    "month": "2026-10-01",
+    "volume_mn": 51.311448,
+    "value_cr": 6568.540708442,
+    "volume_share_pct": 0.2,
+    "value_share_pct": 0.21
+  },
+  {
+    "state": "KERALA",
+    "district": "THRISSUR",
+    "month": "2026-10-01",
+    "volume_mn": 46.034125,
+    "value_cr": 6435.346119419998,
+    "volume_share_pct": 0.18,
+    "value_share_pct": 0.2
+  },
+  {
+    "state": "KERALA",
+    "district": "PALAKKAD",
+    "month": "2026-10-01",
+    "volume_mn": 33.207158,
+    "value_cr": 4722.225249537001,
+    "volume_share_pct": 0.13,
+    "value_share_pct": 0.15
+  },
+  {
+    "state": "KERALA",
+    "district": "KANNUR",
+    "month": "2026-10-01",
+    "volume_mn": 31.3496,
+    "value_cr": 4365.255436900004,
+    "volume_share_pct": 0.12,
+    "value_share_pct": 0.14
+  },
+  {
+    "state": "KERALA",
+    "district": "KOLLAM",
+    "month": "2026-10-01",
+    "volume_mn": 28.286521,
+    "value_cr": 4160.460968970001,
+    "volume_share_pct": 0.11,
+    "value_share_pct": 0.13
+  },
+  {
+    "state": "KERALA",
+    "district": "KOTTAYAM",
+    "month": "2026-10-01",
+    "volume_mn": 26.428111,
+    "value_cr": 3804.944328968,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.12
+  },
+  {
+    "state": "KERALA",
+    "district": "ALAPPUZHA",
+    "month": "2026-10-01",
+    "volume_mn": 26.181717,
+    "value_cr": 3633.9388092640015,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.12
+  },
+  {
+    "state": "KERALA",
+    "district": "IDUKKI",
+    "month": "2026-10-01",
+    "volume_mn": 15.328125,
+    "value_cr": 2516.98447825,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "KERALA",
+    "district": "KASARAGOD",
+    "month": "2026-10-01",
+    "volume_mn": 14.57949,
+    "value_cr": 2190.9687194050002,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "KERALA",
+    "district": "PATHANAMTHITTA",
+    "month": "2026-10-01",
+    "volume_mn": 12.54479,
+    "value_cr": 1841.1652184080006,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "KERALA",
+    "district": "WAYANAD",
+    "month": "2026-10-01",
+    "volume_mn": 11.933774,
+    "value_cr": 1624.1739216040005,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "HARYANA",
+    "district": "GURUGRAM",
+    "month": "2026-10-01",
+    "volume_mn": 201.229166,
+    "value_cr": 22425.673312881,
+    "volume_share_pct": 0.79,
+    "value_share_pct": 0.71
+  },
+  {
+    "state": "HARYANA",
+    "district": "FARIDABAD",
+    "month": "2026-10-01",
+    "volume_mn": 66.738789,
+    "value_cr": 8341.659591694997,
+    "volume_share_pct": 0.26,
+    "value_share_pct": 0.26
+  },
+  {
+    "state": "HARYANA",
+    "district": "SONIPAT",
+    "month": "2026-10-01",
+    "volume_mn": 23.885439,
+    "value_cr": 3442.687158044001,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "HARYANA",
+    "district": "PANIPAT",
+    "month": "2026-10-01",
+    "volume_mn": 18.725046,
+    "value_cr": 2960.454348815002,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.09
+  },
+  {
+    "state": "HARYANA",
+    "district": "KARNAL",
+    "month": "2026-10-01",
+    "volume_mn": 15.845631,
+    "value_cr": 2838.040492928002,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.09
+  },
+  {
+    "state": "HARYANA",
+    "district": "JHAJJAR",
+    "month": "2026-10-01",
+    "volume_mn": 14.416516,
+    "value_cr": 2151.0089604670006,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "HARYANA",
+    "district": "HISAR",
+    "month": "2026-10-01",
+    "volume_mn": 14.286872,
+    "value_cr": 2935.3683630170003,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.09
+  },
+  {
+    "state": "HARYANA",
+    "district": "REWARI",
+    "month": "2026-10-01",
+    "volume_mn": 14.219757,
+    "value_cr": 2056.466100678001,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "HARYANA",
+    "district": "AMBALA",
+    "month": "2026-10-01",
+    "volume_mn": 13.539542,
+    "value_cr": 2238.4247932690014,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "HARYANA",
+    "district": "ROHTAK",
+    "month": "2026-10-01",
+    "volume_mn": 13.127959,
+    "value_cr": 2333.210253527001,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "HARYANA",
+    "district": "NUH",
+    "month": "2026-10-01",
+    "volume_mn": 12.695598,
+    "value_cr": 1704.1814223589993,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "HARYANA",
+    "district": "PANCHKULA",
+    "month": "2026-10-01",
+    "volume_mn": 12.33903,
+    "value_cr": 1775.3725682910003,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "HARYANA",
+    "district": "PALWAL",
+    "month": "2026-10-01",
+    "volume_mn": 12.285693,
+    "value_cr": 1725.9654395579994,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "HARYANA",
+    "district": "YAMUNANAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 9.993567,
+    "value_cr": 1656.4605640850007,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "HARYANA",
+    "district": "KURUKSHETRA",
+    "month": "2026-10-01",
+    "volume_mn": 9.866394,
+    "value_cr": 1848.7259468480004,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "HARYANA",
+    "district": "SIRSA",
+    "month": "2026-10-01",
+    "volume_mn": 7.95107,
+    "value_cr": 1567.9190040730002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "HARYANA",
+    "district": "BHIWANI",
+    "month": "2026-10-01",
+    "volume_mn": 7.122447,
+    "value_cr": 1467.805849219,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "HARYANA",
+    "district": "JIND",
+    "month": "2026-10-01",
+    "volume_mn": 6.956803,
+    "value_cr": 1560.8656566420004,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "HARYANA",
+    "district": "KAITHAL",
+    "month": "2026-10-01",
+    "volume_mn": 6.36679,
+    "value_cr": 1452.3646259470004,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "HARYANA",
+    "district": "MAHENDRAGARH",
+    "month": "2026-10-01",
+    "volume_mn": 6.121414,
+    "value_cr": 1112.7947883359998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "HARYANA",
+    "district": "FATEHABAD",
+    "month": "2026-10-01",
+    "volume_mn": 4.920976,
+    "value_cr": 1084.561243159,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "HARYANA",
+    "district": "CHARKI DADRI",
+    "month": "2026-10-01",
+    "volume_mn": 2.561961,
+    "value_cr": 567.652496327,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ODISHA",
+    "district": "KHORDHA",
+    "month": "2026-10-01",
+    "volume_mn": 74.013313,
+    "value_cr": 8394.796985304998,
+    "volume_share_pct": 0.29,
+    "value_share_pct": 0.27
+  },
+  {
+    "state": "ODISHA",
+    "district": "CUTTACK",
+    "month": "2026-10-01",
+    "volume_mn": 28.80939,
+    "value_cr": 3551.6010903020006,
+    "volume_share_pct": 0.11,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "ODISHA",
+    "district": "GANJAM",
+    "month": "2026-10-01",
+    "volume_mn": 20.675586,
+    "value_cr": 3219.917029683003,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.1
+  },
+  {
+    "state": "ODISHA",
+    "district": "SUNDARGARH",
+    "month": "2026-10-01",
+    "volume_mn": 16.795159,
+    "value_cr": 2105.750915172,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "ODISHA",
+    "district": "BALASORE",
+    "month": "2026-10-01",
+    "volume_mn": 16.299132,
+    "value_cr": 2170.4055910250004,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "ODISHA",
+    "district": "JAJAPUR",
+    "month": "2026-10-01",
+    "volume_mn": 15.601228,
+    "value_cr": 1816.5399661480008,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "ODISHA",
+    "district": "PURI",
+    "month": "2026-10-01",
+    "volume_mn": 15.517193,
+    "value_cr": 1821.3083572009998,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "ODISHA",
+    "district": "KEONJHAR (KENDUJHAR)",
+    "month": "2026-10-01",
+    "volume_mn": 12.317427,
+    "value_cr": 1504.8110373870002,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "ODISHA",
+    "district": "ANUGUL",
+    "month": "2026-10-01",
+    "volume_mn": 10.665798,
+    "value_cr": 1454.2149750840008,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "ODISHA",
+    "district": "SAMBALPUR",
+    "month": "2026-10-01",
+    "volume_mn": 10.582205,
+    "value_cr": 1226.0155614190007,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "ODISHA",
+    "district": "BHADRAK",
+    "month": "2026-10-01",
+    "volume_mn": 10.550271,
+    "value_cr": 1262.0300289150002,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "ODISHA",
+    "district": "MAYURBHANJ",
+    "month": "2026-10-01",
+    "volume_mn": 9.831926,
+    "value_cr": 1194.5373676430002,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "ODISHA",
+    "district": "JAGATSINGHPUR",
+    "month": "2026-10-01",
+    "volume_mn": 8.984111,
+    "value_cr": 1048.691028191,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "ODISHA",
+    "district": "KENDRAPARA",
+    "month": "2026-10-01",
+    "volume_mn": 8.09886,
+    "value_cr": 972.7311599430002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "ODISHA",
+    "district": "KORAPUT",
+    "month": "2026-10-01",
+    "volume_mn": 7.74289,
+    "value_cr": 1068.3350176850001,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "ODISHA",
+    "district": "BALANGIR",
+    "month": "2026-10-01",
+    "volume_mn": 7.734942,
+    "value_cr": 905.981757277,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "ODISHA",
+    "district": "DHENKANAL",
+    "month": "2026-10-01",
+    "volume_mn": 7.691782,
+    "value_cr": 921.0630872700001,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "ODISHA",
+    "district": "KALAHANDI",
+    "month": "2026-10-01",
+    "volume_mn": 7.551778,
+    "value_cr": 825.951634243,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "ODISHA",
+    "district": "JHARSUGUDA",
+    "month": "2026-10-01",
+    "volume_mn": 7.204423,
+    "value_cr": 873.350296543,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "ODISHA",
+    "district": "BARGARH",
+    "month": "2026-10-01",
+    "volume_mn": 6.038699,
+    "value_cr": 799.622101956,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "ODISHA",
+    "district": "RAYAGARHA",
+    "month": "2026-10-01",
+    "volume_mn": 5.99808,
+    "value_cr": 757.6097861910001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ODISHA",
+    "district": "NAYAGARH",
+    "month": "2026-10-01",
+    "volume_mn": 4.813469,
+    "value_cr": 632.7390704280001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ODISHA",
+    "district": "NABARANGAPUR",
+    "month": "2026-10-01",
+    "volume_mn": 4.071913,
+    "value_cr": 548.2371811449999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ODISHA",
+    "district": "MALKANGIRI",
+    "month": "2026-10-01",
+    "volume_mn": 3.126493,
+    "value_cr": 362.59947276599996,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ODISHA",
+    "district": "KANDHAMAL",
+    "month": "2026-10-01",
+    "volume_mn": 2.559483,
+    "value_cr": 333.039925103,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ODISHA",
+    "district": "NUAPARHA",
+    "month": "2026-10-01",
+    "volume_mn": 2.521478,
+    "value_cr": 290.679340788,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ODISHA",
+    "district": "GAJAPATI",
+    "month": "2026-10-01",
+    "volume_mn": 2.46615,
+    "value_cr": 325.21736206300005,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ODISHA",
+    "district": "SUBARNAPUR",
+    "month": "2026-10-01",
+    "volume_mn": 2.437557,
+    "value_cr": 306.00833102899986,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ODISHA",
+    "district": "BOUDH",
+    "month": "2026-10-01",
+    "volume_mn": 1.531569,
+    "value_cr": 194.24914540800015,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ODISHA",
+    "district": "DEOGARH",
+    "month": "2026-10-01",
+    "volume_mn": 0.986746,
+    "value_cr": 131.98914032200005,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ASSAM",
+    "district": "KAMRUP METRO",
+    "month": "2026-10-01",
+    "volume_mn": 58.369422,
+    "value_cr": 5603.629690853997,
+    "volume_share_pct": 0.23,
+    "value_share_pct": 0.18
+  },
+  {
+    "state": "ASSAM",
+    "district": "KAMRUP RURAL",
+    "month": "2026-10-01",
+    "volume_mn": 14.711836,
+    "value_cr": 1393.2556075290004,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "ASSAM",
+    "district": "DIBRUGARH",
+    "month": "2026-10-01",
+    "volume_mn": 14.445465,
+    "value_cr": 1272.193680708,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "ASSAM",
+    "district": "CACHAR",
+    "month": "2026-10-01",
+    "volume_mn": 12.928207,
+    "value_cr": 1350.167503572001,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "ASSAM",
+    "district": "NAGAON",
+    "month": "2026-10-01",
+    "volume_mn": 12.64848,
+    "value_cr": 1291.192552472,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "ASSAM",
+    "district": "SONITPUR",
+    "month": "2026-10-01",
+    "volume_mn": 10.658463,
+    "value_cr": 1007.9283610960003,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "ASSAM",
+    "district": "TINSUKIA",
+    "month": "2026-10-01",
+    "volume_mn": 9.840868,
+    "value_cr": 987.6230603680004,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "ASSAM",
+    "district": "LAKHIMPUR",
+    "month": "2026-10-01",
+    "volume_mn": 9.321753,
+    "value_cr": 783.6916286120002,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ASSAM",
+    "district": "GOLAGHAT",
+    "month": "2026-10-01",
+    "volume_mn": 9.223143,
+    "value_cr": 852.07093994,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "ASSAM",
+    "district": "JORHAT",
+    "month": "2026-10-01",
+    "volume_mn": 9.213112,
+    "value_cr": 829.6346727739999,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "ASSAM",
+    "district": "BARPETA",
+    "month": "2026-10-01",
+    "volume_mn": 8.790164,
+    "value_cr": 974.7024395959995,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "ASSAM",
+    "district": "DHUBRI",
+    "month": "2026-10-01",
+    "volume_mn": 8.095816,
+    "value_cr": 891.7364340120001,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "ASSAM",
+    "district": "HOJAI",
+    "month": "2026-10-01",
+    "volume_mn": 7.517116,
+    "value_cr": 752.6071446720001,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ASSAM",
+    "district": "GOALPARA",
+    "month": "2026-10-01",
+    "volume_mn": 6.885593,
+    "value_cr": 811.3732139489999,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "ASSAM",
+    "district": "SIBSAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 6.710969,
+    "value_cr": 588.529006755,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ASSAM",
+    "district": "MARIGAON",
+    "month": "2026-10-01",
+    "volume_mn": 6.577741,
+    "value_cr": 727.7498059219998,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ASSAM",
+    "district": "DHEMAJI",
+    "month": "2026-10-01",
+    "volume_mn": 6.451548,
+    "value_cr": 560.9714656470002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ASSAM",
+    "district": "DARANG",
+    "month": "2026-10-01",
+    "volume_mn": 6.198224,
+    "value_cr": 659.3934481640001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ASSAM",
+    "district": "SRIBHUMI",
+    "month": "2026-10-01",
+    "volume_mn": 6.001295,
+    "value_cr": 698.2372975640001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ASSAM",
+    "district": "KARBI ANGLONG",
+    "month": "2026-10-01",
+    "volume_mn": 5.579908,
+    "value_cr": 526.2797265579999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ASSAM",
+    "district": "BONGAIGAON",
+    "month": "2026-10-01",
+    "volume_mn": 5.405911,
+    "value_cr": 580.0756461079999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ASSAM",
+    "district": "BISWANATH",
+    "month": "2026-10-01",
+    "volume_mn": 5.106384,
+    "value_cr": 434.97703236300003,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ASSAM",
+    "district": "KOKRAJHAR",
+    "month": "2026-10-01",
+    "volume_mn": 5.028221,
+    "value_cr": 541.5196474920001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ASSAM",
+    "district": "NALBARI",
+    "month": "2026-10-01",
+    "volume_mn": 5.01503,
+    "value_cr": 502.81856909699985,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ASSAM",
+    "district": "UDALGURI",
+    "month": "2026-10-01",
+    "volume_mn": 4.43162,
+    "value_cr": 429.2367881279999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ASSAM",
+    "district": "HAILAKANDI",
+    "month": "2026-10-01",
+    "volume_mn": 3.452758,
+    "value_cr": 358.83692046200014,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ASSAM",
+    "district": "CHIRANG",
+    "month": "2026-10-01",
+    "volume_mn": 2.891356,
+    "value_cr": 315.5356693209999,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ASSAM",
+    "district": "BAKSA",
+    "month": "2026-10-01",
+    "volume_mn": 2.83997,
+    "value_cr": 307.242917386,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ASSAM",
+    "district": "CHARAIDEO",
+    "month": "2026-10-01",
+    "volume_mn": 2.694544,
+    "value_cr": 246.17702849100004,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ASSAM",
+    "district": "DIMA HASAO",
+    "month": "2026-10-01",
+    "volume_mn": 2.394316,
+    "value_cr": 224.8149376270001,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ASSAM",
+    "district": "BAJALI",
+    "month": "2026-10-01",
+    "volume_mn": 2.208878,
+    "value_cr": 235.02345222600002,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ASSAM",
+    "district": "SOUTH SALMARA",
+    "month": "2026-10-01",
+    "volume_mn": 2.201219,
+    "value_cr": 253.119812122,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ASSAM",
+    "district": "TAMULPUR",
+    "month": "2026-10-01",
+    "volume_mn": 2.081105,
+    "value_cr": 218.13512731100005,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ASSAM",
+    "district": "WEST KARBI ANAGLONG",
+    "month": "2026-10-01",
+    "volume_mn": 1.340893,
+    "value_cr": 113.32149155000008,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ASSAM",
+    "district": "MAJULI",
+    "month": "2026-10-01",
+    "volume_mn": 0.997213,
+    "value_cr": 78.55301693300005,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "PUNJAB",
+    "district": "SAS NAGAR (SAHIBZADA AJIT SINGH NAGAR)",
+    "month": "2026-10-01",
+    "volume_mn": 54.641419,
+    "value_cr": 6998.061088374997,
+    "volume_share_pct": 0.21,
+    "value_share_pct": 0.22
+  },
+  {
+    "state": "PUNJAB",
+    "district": "LUDHIANA",
+    "month": "2026-10-01",
+    "volume_mn": 50.173317,
+    "value_cr": 8366.133749857001,
+    "volume_share_pct": 0.2,
+    "value_share_pct": 0.27
+  },
+  {
+    "state": "PUNJAB",
+    "district": "AMRITSAR",
+    "month": "2026-10-01",
+    "volume_mn": 21.131706,
+    "value_cr": 4214.8556299910015,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.13
+  },
+  {
+    "state": "PUNJAB",
+    "district": "PATIALA",
+    "month": "2026-10-01",
+    "volume_mn": 21.075689,
+    "value_cr": 3452.9617881550002,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "PUNJAB",
+    "district": "JALANDHAR",
+    "month": "2026-10-01",
+    "volume_mn": 20.482177,
+    "value_cr": 3531.388288684002,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "PUNJAB",
+    "district": "BATHINDA",
+    "month": "2026-10-01",
+    "volume_mn": 10.889845,
+    "value_cr": 1848.4796490540004,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "PUNJAB",
+    "district": "HOSHIARPUR",
+    "month": "2026-10-01",
+    "volume_mn": 8.435468,
+    "value_cr": 1519.9948774000002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "PUNJAB",
+    "district": "KAPURTHALA",
+    "month": "2026-10-01",
+    "volume_mn": 7.993986,
+    "value_cr": 1140.9566915070004,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "PUNJAB",
+    "district": "GURDASPUR",
+    "month": "2026-10-01",
+    "volume_mn": 7.481413,
+    "value_cr": 1575.1249585810006,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "PUNJAB",
+    "district": "FAZILKA",
+    "month": "2026-10-01",
+    "volume_mn": 6.936332,
+    "value_cr": 1143.48555194,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "PUNJAB",
+    "district": "SANGRUR",
+    "month": "2026-10-01",
+    "volume_mn": 6.575246,
+    "value_cr": 1315.8902406240002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "PUNJAB",
+    "district": "FIROZPUR",
+    "month": "2026-10-01",
+    "volume_mn": 5.792536,
+    "value_cr": 1065.3482158029994,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "PUNJAB",
+    "district": "RUPNAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 5.707126,
+    "value_cr": 922.555802751,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "PUNJAB",
+    "district": "PATHANKOT",
+    "month": "2026-10-01",
+    "volume_mn": 5.013084,
+    "value_cr": 847.362258826,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "PUNJAB",
+    "district": "FATEHGARH SAHIB",
+    "month": "2026-10-01",
+    "volume_mn": 4.988516,
+    "value_cr": 799.5727894909996,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "PUNJAB",
+    "district": "SRI MUKTSAR SAHIB",
+    "month": "2026-10-01",
+    "volume_mn": 4.765806,
+    "value_cr": 876.8327204959999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "PUNJAB",
+    "district": "MOGA",
+    "month": "2026-10-01",
+    "volume_mn": 4.482177,
+    "value_cr": 916.2980889719994,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "PUNJAB",
+    "district": "TARN TARAN",
+    "month": "2026-10-01",
+    "volume_mn": 4.409451,
+    "value_cr": 1071.799025878,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "PUNJAB",
+    "district": "FARIDKOT",
+    "month": "2026-10-01",
+    "volume_mn": 3.342977,
+    "value_cr": 632.94310703,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "PUNJAB",
+    "district": "MANSA",
+    "month": "2026-10-01",
+    "volume_mn": 2.978061,
+    "value_cr": 605.745189506,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "PUNJAB",
+    "district": "BARNALA",
+    "month": "2026-10-01",
+    "volume_mn": 2.949888,
+    "value_cr": 597.913455855,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "PUNJAB",
+    "district": "SHAHID BHAGAT SINGH NAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 2.764965,
+    "value_cr": 506.370913708,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "PUNJAB",
+    "district": "MALER KOTLA",
+    "month": "2026-10-01",
+    "volume_mn": 2.317576,
+    "value_cr": 448.59913611899975,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "RANCHI",
+    "month": "2026-10-01",
+    "volume_mn": 44.447471,
+    "value_cr": 5310.319016060002,
+    "volume_share_pct": 0.17,
+    "value_share_pct": 0.17
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "EAST SINGHBHUM",
+    "month": "2026-10-01",
+    "volume_mn": 25.965819,
+    "value_cr": 2906.1262261150005,
+    "volume_share_pct": 0.1,
+    "value_share_pct": 0.09
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "DHANBAD",
+    "month": "2026-10-01",
+    "volume_mn": 21.712371,
+    "value_cr": 2625.7252264750014,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "BOKARO",
+    "month": "2026-10-01",
+    "volume_mn": 15.803567,
+    "value_cr": 1803.0589824629997,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "HAZARIBAGH",
+    "month": "2026-10-01",
+    "volume_mn": 14.435366,
+    "value_cr": 1962.080241288001,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "GIRIDIH",
+    "month": "2026-10-01",
+    "volume_mn": 12.828146,
+    "value_cr": 1672.240676137001,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "PALAMU",
+    "month": "2026-10-01",
+    "volume_mn": 10.659783,
+    "value_cr": 1367.832644133001,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "SARAIKELA-KHARSAWAN",
+    "month": "2026-10-01",
+    "volume_mn": 8.777045,
+    "value_cr": 890.3895755809998,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "DEOGHAR",
+    "month": "2026-10-01",
+    "volume_mn": 8.25361,
+    "value_cr": 967.56068203,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "RAMGARH",
+    "month": "2026-10-01",
+    "volume_mn": 7.349178,
+    "value_cr": 945.6157674870003,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "GARHWA",
+    "month": "2026-10-01",
+    "volume_mn": 6.976965,
+    "value_cr": 898.1480573950003,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "KODERMA",
+    "month": "2026-10-01",
+    "volume_mn": 5.456869,
+    "value_cr": 774.201123408,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "GODDA",
+    "month": "2026-10-01",
+    "volume_mn": 4.596594,
+    "value_cr": 548.6185804549999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "CHATRA",
+    "month": "2026-10-01",
+    "volume_mn": 4.448406,
+    "value_cr": 642.593709451,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "WEST SINGHBHUM",
+    "month": "2026-10-01",
+    "volume_mn": 4.397702,
+    "value_cr": 518.612589589,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "SAHIBGANJ",
+    "month": "2026-10-01",
+    "volume_mn": 4.104654,
+    "value_cr": 543.061115838,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "DUMKA",
+    "month": "2026-10-01",
+    "volume_mn": 3.796583,
+    "value_cr": 479.4088876830001,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "LATEHAR",
+    "month": "2026-10-01",
+    "volume_mn": 3.058202,
+    "value_cr": 433.59677147499974,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "GUMLA",
+    "month": "2026-10-01",
+    "volume_mn": 2.376754,
+    "value_cr": 349.13292482199995,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "PAKUR",
+    "month": "2026-10-01",
+    "volume_mn": 2.365279,
+    "value_cr": 356.30327398099996,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "LOHARDAGA",
+    "month": "2026-10-01",
+    "volume_mn": 2.071259,
+    "value_cr": 272.80612194699995,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "JAMTARA",
+    "month": "2026-10-01",
+    "volume_mn": 1.85775,
+    "value_cr": 241.40992015199996,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "KHUNTI",
+    "month": "2026-10-01",
+    "volume_mn": 1.265981,
+    "value_cr": 191.9312273580001,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JHARKHAND",
+    "district": "SIMDEGA",
+    "month": "2026-10-01",
+    "volume_mn": 1.146601,
+    "value_cr": 185.58560682700008,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "RAIPUR",
+    "month": "2026-10-01",
+    "volume_mn": 38.163713,
+    "value_cr": 4936.903777272001,
+    "volume_share_pct": 0.15,
+    "value_share_pct": 0.16
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "DURG",
+    "month": "2026-10-01",
+    "volume_mn": 19.502158,
+    "value_cr": 2369.997294538001,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "BILASPUR",
+    "month": "2026-10-01",
+    "volume_mn": 17.772098,
+    "value_cr": 1963.5411084080006,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "RAIGARH",
+    "month": "2026-10-01",
+    "volume_mn": 9.370743,
+    "value_cr": 1043.2132835489997,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "KORBA",
+    "month": "2026-10-01",
+    "volume_mn": 9.133048,
+    "value_cr": 1004.1156551310005,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "SURGUJA",
+    "month": "2026-10-01",
+    "volume_mn": 5.738035,
+    "value_cr": 665.1997020979996,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "JANJGIR - CHAMPA",
+    "month": "2026-10-01",
+    "volume_mn": 5.077816,
+    "value_cr": 549.1167863179998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "RAJNANDGAON",
+    "month": "2026-10-01",
+    "volume_mn": 4.868057,
+    "value_cr": 622.0340280789999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "BASTAR",
+    "month": "2026-10-01",
+    "volume_mn": 4.597528,
+    "value_cr": 584.7652766610001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "BALODA BAZAR",
+    "month": "2026-10-01",
+    "volume_mn": 4.333862,
+    "value_cr": 515.3961350699998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "MAHASAMUND",
+    "month": "2026-10-01",
+    "volume_mn": 4.21173,
+    "value_cr": 539.3811747499998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "KAWARDHA (KABIRDHAM)",
+    "month": "2026-10-01",
+    "volume_mn": 3.744309,
+    "value_cr": 362.21062876399986,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "UTTAR BASTAR KANKER",
+    "month": "2026-10-01",
+    "volume_mn": 3.073049,
+    "value_cr": 376.0987889349998,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "SURAJPUR",
+    "month": "2026-10-01",
+    "volume_mn": 2.998514,
+    "value_cr": 340.372276474,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "JASHPUR",
+    "month": "2026-10-01",
+    "volume_mn": 2.85792,
+    "value_cr": 352.60334794399984,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "SAKTI",
+    "month": "2026-10-01",
+    "volume_mn": 2.820139,
+    "value_cr": 309.6799962109999,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "BEMETARA",
+    "month": "2026-10-01",
+    "volume_mn": 2.735306,
+    "value_cr": 320.62641805599986,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "DHAMTARI",
+    "month": "2026-10-01",
+    "volume_mn": 2.622973,
+    "value_cr": 362.31787787199994,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "BALOD",
+    "month": "2026-10-01",
+    "volume_mn": 2.55867,
+    "value_cr": 307.20546784999993,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "BALRAMPUR",
+    "month": "2026-10-01",
+    "volume_mn": 2.539694,
+    "value_cr": 318.06265095500004,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "MUNGELI",
+    "month": "2026-10-01",
+    "volume_mn": 2.504953,
+    "value_cr": 262.78917674800005,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "SARANGARH-BILAIGARH",
+    "month": "2026-10-01",
+    "volume_mn": 2.286164,
+    "value_cr": 274.5472165400001,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "KONDAGAON",
+    "month": "2026-10-01",
+    "volume_mn": 1.726968,
+    "value_cr": 219.15125652999998,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "GARIYABAND",
+    "month": "2026-10-01",
+    "volume_mn": 1.698882,
+    "value_cr": 193.6665979470001,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "DAKSHIN BASTAR DANTEWARA",
+    "month": "2026-10-01",
+    "volume_mn": 1.686418,
+    "value_cr": 238.034340206,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "MANENDRAGARH-CHIRMIRI-BHARATPUR",
+    "month": "2026-10-01",
+    "volume_mn": 1.613024,
+    "value_cr": 194.15358095700003,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "KOREA",
+    "month": "2026-10-01",
+    "volume_mn": 1.343556,
+    "value_cr": 151.06836390100008,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "GAURELA-PENDRA-MARWAHI",
+    "month": "2026-10-01",
+    "volume_mn": 1.299408,
+    "value_cr": 143.41006948000003,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "BIJAPUR",
+    "month": "2026-10-01",
+    "volume_mn": 1.134594,
+    "value_cr": 162.83623058300006,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "KHAIRGARH-CHHUIKHADAN-GANDAI",
+    "month": "2026-10-01",
+    "volume_mn": 1.092947,
+    "value_cr": 129.05114159400006,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "SUKMA",
+    "month": "2026-10-01",
+    "volume_mn": 0.831316,
+    "value_cr": 128.64809424199996,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "NARAYANPUR",
+    "month": "2026-10-01",
+    "volume_mn": 0.661216,
+    "value_cr": 89.76733046800007,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "CHHATTISGARH",
+    "district": "MOHLA-MANPUR-AMBAGARH CHOWKI",
+    "month": "2026-10-01",
+    "volume_mn": 0.608067,
+    "value_cr": 71.86278705100003,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "UTTARAKHAND",
+    "district": "DEHRADUN",
+    "month": "2026-10-01",
+    "volume_mn": 56.688635,
+    "value_cr": 6742.672587263001,
+    "volume_share_pct": 0.22,
+    "value_share_pct": 0.21
+  },
+  {
+    "state": "UTTARAKHAND",
+    "district": "HARIDWAR",
+    "month": "2026-10-01",
+    "volume_mn": 27.517237,
+    "value_cr": 3325.1740259599997,
+    "volume_share_pct": 0.11,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "UTTARAKHAND",
+    "district": "UDHAM SINGH NAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 21.410417,
+    "value_cr": 2633.6170393510006,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "UTTARAKHAND",
+    "district": "NAINITAL",
+    "month": "2026-10-01",
+    "volume_mn": 14.601581,
+    "value_cr": 1901.8935003910012,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.06
+  },
+  {
+    "state": "UTTARAKHAND",
+    "district": "PAURI GARHWAL",
+    "month": "2026-10-01",
+    "volume_mn": 4.354286,
+    "value_cr": 553.097208943,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "UTTARAKHAND",
+    "district": "TEHRI GARHWAL",
+    "month": "2026-10-01",
+    "volume_mn": 4.14456,
+    "value_cr": 547.168647808,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "UTTARAKHAND",
+    "district": "CHAMOLI",
+    "month": "2026-10-01",
+    "volume_mn": 2.428067,
+    "value_cr": 353.6058961979997,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "UTTARAKHAND",
+    "district": "ALMORA",
+    "month": "2026-10-01",
+    "volume_mn": 2.369288,
+    "value_cr": 325.57655106299995,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "UTTARAKHAND",
+    "district": "PITHORAGARH",
+    "month": "2026-10-01",
+    "volume_mn": 2.307415,
+    "value_cr": 312.6243375869999,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "UTTARAKHAND",
+    "district": "RUDRAPRAYAG",
+    "month": "2026-10-01",
+    "volume_mn": 2.024469,
+    "value_cr": 330.91818162,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "UTTARAKHAND",
+    "district": "UTTARKASHI",
+    "month": "2026-10-01",
+    "volume_mn": 1.83435,
+    "value_cr": 267.5934431619999,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "UTTARAKHAND",
+    "district": "CHAMPAWAT",
+    "month": "2026-10-01",
+    "volume_mn": 1.367627,
+    "value_cr": 174.0149167790001,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "UTTARAKHAND",
+    "district": "BAGESHWAR",
+    "month": "2026-10-01",
+    "volume_mn": 0.831951,
+    "value_cr": 111.84248918800009,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "JAMMU",
+    "month": "2026-10-01",
+    "volume_mn": 23.853756,
+    "value_cr": 3329.8782782420008,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.11
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "SRINAGAR",
+    "month": "2026-10-01",
+    "volume_mn": 16.815385,
+    "value_cr": 2402.549712656,
+    "volume_share_pct": 0.07,
+    "value_share_pct": 0.08
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "BARAMULA",
+    "month": "2026-10-01",
+    "volume_mn": 8.416329,
+    "value_cr": 1069.548145465,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "ANANTNAG",
+    "month": "2026-10-01",
+    "volume_mn": 7.641769,
+    "value_cr": 974.9075398660002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "BADGAM",
+    "month": "2026-10-01",
+    "volume_mn": 6.81168,
+    "value_cr": 930.3514943330002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "KUPWARA",
+    "month": "2026-10-01",
+    "volume_mn": 5.079485,
+    "value_cr": 581.6009396169998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "PULWAMA",
+    "month": "2026-10-01",
+    "volume_mn": 4.689166,
+    "value_cr": 646.5224218249998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "KATHUA",
+    "month": "2026-10-01",
+    "volume_mn": 3.899491,
+    "value_cr": 571.9644667509998,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "SAMBA",
+    "month": "2026-10-01",
+    "volume_mn": 3.555589,
+    "value_cr": 502.58732626399984,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "UDHAMPUR",
+    "month": "2026-10-01",
+    "volume_mn": 3.277317,
+    "value_cr": 463.6011935619999,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "KULGAM",
+    "month": "2026-10-01",
+    "volume_mn": 3.058774,
+    "value_cr": 412.331672541,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "RAJAURI",
+    "month": "2026-10-01",
+    "volume_mn": 2.97154,
+    "value_cr": 437.0752268709998,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "GANDERBAL",
+    "month": "2026-10-01",
+    "volume_mn": 2.62121,
+    "value_cr": 329.7335730749999,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "SHUPIYAN",
+    "month": "2026-10-01",
+    "volume_mn": 2.587346,
+    "value_cr": 359.1353955359998,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "RIASI",
+    "month": "2026-10-01",
+    "volume_mn": 2.518846,
+    "value_cr": 315.303019186,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "BANDIPURA",
+    "month": "2026-10-01",
+    "volume_mn": 2.490236,
+    "value_cr": 300.668353267,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "DODA",
+    "month": "2026-10-01",
+    "volume_mn": 2.161286,
+    "value_cr": 248.74145489899993,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "PUNCH",
+    "month": "2026-10-01",
+    "volume_mn": 2.132637,
+    "value_cr": 303.2337029579999,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "RAMBAN",
+    "month": "2026-10-01",
+    "volume_mn": 1.581196,
+    "value_cr": 186.45103181500005,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "KISHTWAR",
+    "month": "2026-10-01",
+    "volume_mn": 1.399793,
+    "value_cr": 168.44467380499998,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "MIRPUR",
+    "month": "2026-10-01",
+    "volume_mn": 0.00422,
+    "value_cr": 1.1914927990000002,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "JAMMU AND KASHMIR",
+    "district": "MUZAFFARABAD",
+    "month": "2026-10-01",
+    "volume_mn": 0.004086,
+    "value_cr": 1.1729916430000003,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "HIMACHAL PRADESH",
+    "district": "SOLAN",
+    "month": "2026-10-01",
+    "volume_mn": 15.304863,
+    "value_cr": 1679.5609331660007,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "HIMACHAL PRADESH",
+    "district": "KANGRA",
+    "month": "2026-10-01",
+    "volume_mn": 11.653018,
+    "value_cr": 1608.1158636660005,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "HIMACHAL PRADESH",
+    "district": "SHIMLA",
+    "month": "2026-10-01",
+    "volume_mn": 10.981258,
+    "value_cr": 1478.181302365,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "HIMACHAL PRADESH",
+    "district": "MANDI",
+    "month": "2026-10-01",
+    "volume_mn": 7.055996,
+    "value_cr": 948.9860024250002,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "HIMACHAL PRADESH",
+    "district": "KULLU",
+    "month": "2026-10-01",
+    "volume_mn": 6.846316,
+    "value_cr": 993.4986940989996,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "HIMACHAL PRADESH",
+    "district": "SIRMAUR",
+    "month": "2026-10-01",
+    "volume_mn": 4.936124,
+    "value_cr": 595.770356064,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "HIMACHAL PRADESH",
+    "district": "UNA",
+    "month": "2026-10-01",
+    "volume_mn": 3.751647,
+    "value_cr": 545.4925012989997,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "HIMACHAL PRADESH",
+    "district": "HAMIRPUR",
+    "month": "2026-10-01",
+    "volume_mn": 3.604384,
+    "value_cr": 485.76291769499977,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "HIMACHAL PRADESH",
+    "district": "BILASPUR",
+    "month": "2026-10-01",
+    "volume_mn": 2.722783,
+    "value_cr": 368.683740418,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "HIMACHAL PRADESH",
+    "district": "CHAMBA",
+    "month": "2026-10-01",
+    "volume_mn": 2.391133,
+    "value_cr": 318.95873026399994,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "HIMACHAL PRADESH",
+    "district": "KINNAUR",
+    "month": "2026-10-01",
+    "volume_mn": 1.189832,
+    "value_cr": 218.034720765,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "HIMACHAL PRADESH",
+    "district": "LAHAUL & SPITI",
+    "month": "2026-10-01",
+    "volume_mn": 0.546709,
+    "value_cr": 103.68721496600007,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "GOA",
+    "district": "NORTH GOA",
+    "month": "2026-10-01",
+    "volume_mn": 23.98252,
+    "value_cr": 3746.8755689380014,
+    "volume_share_pct": 0.09,
+    "value_share_pct": 0.12
+  },
+  {
+    "state": "GOA",
+    "district": "SOUTH GOA",
+    "month": "2026-10-01",
+    "volume_mn": 15.849179,
+    "value_cr": 2175.204721885001,
+    "volume_share_pct": 0.06,
+    "value_share_pct": 0.07
+  },
+  {
+    "state": "GOA",
+    "district": "KUSHAVATI",
+    "month": "2026-10-01",
+    "volume_mn": 2.272875,
+    "value_cr": 323.34778398799995,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "CHANDIGARH",
+    "district": "CHANDIGARH",
+    "month": "2026-10-01",
+    "volume_mn": 30.737309,
+    "value_cr": 3894.4986749260015,
+    "volume_share_pct": 0.12,
+    "value_share_pct": 0.12
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "PAPUMPARE",
+    "month": "2026-10-01",
+    "volume_mn": 11.781323,
+    "value_cr": 1471.5975863890003,
+    "volume_share_pct": 0.05,
+    "value_share_pct": 0.05
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "EAST SIANG",
+    "month": "2026-10-01",
+    "volume_mn": 2.43171,
+    "value_cr": 269.343649036,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "WEST KAMENG",
+    "month": "2026-10-01",
+    "volume_mn": 1.559867,
+    "value_cr": 239.08174037999993,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "NAMSAI",
+    "month": "2026-10-01",
+    "volume_mn": 1.291041,
+    "value_cr": 152.57983043600004,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "WEST SIANG",
+    "month": "2026-10-01",
+    "volume_mn": 1.173337,
+    "value_cr": 154.27949976900007,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "CHANGLANG",
+    "month": "2026-10-01",
+    "volume_mn": 1.166502,
+    "value_cr": 139.5777538060001,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "LOWER DIBANG VALLEY",
+    "month": "2026-10-01",
+    "volume_mn": 0.967867,
+    "value_cr": 119.95434013700013,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "LOHIT",
+    "month": "2026-10-01",
+    "volume_mn": 0.948867,
+    "value_cr": 107.12212381200008,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "LOWER SUBANSIRI",
+    "month": "2026-10-01",
+    "volume_mn": 0.856524,
+    "value_cr": 112.33372000800009,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "TAWANG",
+    "month": "2026-10-01",
+    "volume_mn": 0.800618,
+    "value_cr": 167.40232860200004,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "EAST KAMENG",
+    "month": "2026-10-01",
+    "volume_mn": 0.661716,
+    "value_cr": 86.27884067800004,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "TIRAP",
+    "month": "2026-10-01",
+    "volume_mn": 0.624194,
+    "value_cr": 73.43425202500006,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "UPPER SUBANSIRI",
+    "month": "2026-10-01",
+    "volume_mn": 0.623962,
+    "value_cr": 88.77766869800006,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "SIANG",
+    "month": "2026-10-01",
+    "volume_mn": 0.40893,
+    "value_cr": 51.052934542000024,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "LONGDING",
+    "month": "2026-10-01",
+    "volume_mn": 0.356153,
+    "value_cr": 42.43063753100001,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "UPPER SIANG",
+    "month": "2026-10-01",
+    "volume_mn": 0.339599,
+    "value_cr": 50.63521513499999,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "LEPA RADA",
+    "month": "2026-10-01",
+    "volume_mn": 0.325304,
+    "value_cr": 43.62888270599999,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "KEYI PANYOR",
+    "month": "2026-10-01",
+    "volume_mn": 0.29364,
+    "value_cr": 35.965194192,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "KAMLE",
+    "month": "2026-10-01",
+    "volume_mn": 0.221942,
+    "value_cr": 27.980929677,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "ANJAW",
+    "month": "2026-10-01",
+    "volume_mn": 0.20902,
+    "value_cr": 33.768061029,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "KRA DAADI",
+    "month": "2026-10-01",
+    "volume_mn": 0.167343,
+    "value_cr": 24.285883140999992,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "KURUNG KUMEY",
+    "month": "2026-10-01",
+    "volume_mn": 0.160789,
+    "value_cr": 28.43194343999999,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "DIBANG VALLEY",
+    "month": "2026-10-01",
+    "volume_mn": 0.159082,
+    "value_cr": 25.971823173999994,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "SHI YOMI",
+    "month": "2026-10-01",
+    "volume_mn": 0.125633,
+    "value_cr": 26.859429013999993,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "PAKKE KESSANG",
+    "month": "2026-10-01",
+    "volume_mn": 0.124656,
+    "value_cr": 15.173632859000007,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "LOWER SIANG",
+    "month": "2026-10-01",
+    "volume_mn": 0.118075,
+    "value_cr": 15.158175965999996,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ARUNACHAL PRADESH",
+    "district": "BICHOM",
+    "month": "2026-10-01",
+    "volume_mn": 0.100929,
+    "value_cr": 15.194729801000001,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "PUDUCHERRY",
+    "district": "PUDUCHERRY",
+    "month": "2026-10-01",
+    "volume_mn": 20.365414,
+    "value_cr": 2774.4253545099996,
+    "volume_share_pct": 0.08,
+    "value_share_pct": 0.09
+  },
+  {
+    "state": "PUDUCHERRY",
+    "district": "KARAIKAL",
+    "month": "2026-10-01",
+    "volume_mn": 2.567814,
+    "value_cr": 384.62307538399995,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MEGHALAYA",
+    "district": "EAST KHASI HILLS",
+    "month": "2026-10-01",
+    "volume_mn": 9.857597,
+    "value_cr": 1213.0398681850004,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "MEGHALAYA",
+    "district": "WEST GARO HILLS",
+    "month": "2026-10-01",
+    "volume_mn": 3.785643,
+    "value_cr": 357.57815856300016,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MEGHALAYA",
+    "district": "RI-BHOI",
+    "month": "2026-10-01",
+    "volume_mn": 2.174631,
+    "value_cr": 263.10204143399994,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MEGHALAYA",
+    "district": "WEST JAINTIA HILLS",
+    "month": "2026-10-01",
+    "volume_mn": 1.377842,
+    "value_cr": 166.31795780300004,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MEGHALAYA",
+    "district": "EAST JAINTIA HILLS",
+    "month": "2026-10-01",
+    "volume_mn": 1.064578,
+    "value_cr": 158.92439651000004,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MEGHALAYA",
+    "district": "NORTH GARO HILLS",
+    "month": "2026-10-01",
+    "volume_mn": 0.756259,
+    "value_cr": 68.66221349100003,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MEGHALAYA",
+    "district": "EAST GARO HILLS",
+    "month": "2026-10-01",
+    "volume_mn": 0.753349,
+    "value_cr": 62.85643278399998,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MEGHALAYA",
+    "district": "SOUTH WEST GARO HILLS",
+    "month": "2026-10-01",
+    "volume_mn": 0.720061,
+    "value_cr": 75.70542977100004,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MEGHALAYA",
+    "district": "SOUTH GARO HILLS",
+    "month": "2026-10-01",
+    "volume_mn": 0.512488,
+    "value_cr": 49.98975592400001,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MEGHALAYA",
+    "district": "WEST KHASI HILLS",
+    "month": "2026-10-01",
+    "volume_mn": 0.443114,
+    "value_cr": 69.94870945400001,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MEGHALAYA",
+    "district": "SOUTH WEST KHASI HILLS",
+    "month": "2026-10-01",
+    "volume_mn": 0.206893,
+    "value_cr": 36.465248325000005,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MEGHALAYA",
+    "district": "EASTERN WEST KHASI HILLS",
+    "month": "2026-10-01",
+    "volume_mn": 0.16602,
+    "value_cr": 27.352600151999987,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "TRIPURA",
+    "district": "WEST TRIPURA",
+    "month": "2026-10-01",
+    "volume_mn": 10.010919,
+    "value_cr": 1182.0957094200003,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "TRIPURA",
+    "district": "NORTH TRIPURA",
+    "month": "2026-10-01",
+    "volume_mn": 2.2452,
+    "value_cr": 269.85182413699994,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "TRIPURA",
+    "district": "GOMTI",
+    "month": "2026-10-01",
+    "volume_mn": 1.811834,
+    "value_cr": 247.72448268299993,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "TRIPURA",
+    "district": "SEPAHIJALA",
+    "month": "2026-10-01",
+    "volume_mn": 1.588915,
+    "value_cr": 219.17155555099993,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "TRIPURA",
+    "district": "DHALAI",
+    "month": "2026-10-01",
+    "volume_mn": 1.428247,
+    "value_cr": 172.5621739270001,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "TRIPURA",
+    "district": "SOUTH TRIPURA",
+    "month": "2026-10-01",
+    "volume_mn": 1.418943,
+    "value_cr": 201.90178369100002,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "TRIPURA",
+    "district": "UNAKOTI",
+    "month": "2026-10-01",
+    "volume_mn": 1.332442,
+    "value_cr": 156.8862669060001,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "TRIPURA",
+    "district": "KHOWAI",
+    "month": "2026-10-01",
+    "volume_mn": 1.04981,
+    "value_cr": 138.20222230300004,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MANIPUR",
+    "district": "IMPHAL WEST",
+    "month": "2026-10-01",
+    "volume_mn": 6.11404,
+    "value_cr": 1136.8752393350005,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "MANIPUR",
+    "district": "IMPHAL EAST",
+    "month": "2026-10-01",
+    "volume_mn": 4.366799,
+    "value_cr": 748.3943903799999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "MANIPUR",
+    "district": "CHURACHANDPUR",
+    "month": "2026-10-01",
+    "volume_mn": 2.038596,
+    "value_cr": 312.77800993199986,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MANIPUR",
+    "district": "THOUBAL",
+    "month": "2026-10-01",
+    "volume_mn": 1.750827,
+    "value_cr": 286.1595009680001,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MANIPUR",
+    "district": "BISHNUPUR",
+    "month": "2026-10-01",
+    "volume_mn": 1.403461,
+    "value_cr": 232.57850239400005,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MANIPUR",
+    "district": "KANGPOKPI",
+    "month": "2026-10-01",
+    "volume_mn": 0.746442,
+    "value_cr": 134.319786582,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MANIPUR",
+    "district": "KAKCHING",
+    "month": "2026-10-01",
+    "volume_mn": 0.693289,
+    "value_cr": 123.13635439900003,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MANIPUR",
+    "district": "SENAPATI",
+    "month": "2026-10-01",
+    "volume_mn": 0.594972,
+    "value_cr": 111.24937174800003,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MANIPUR",
+    "district": "UKHRUL",
+    "month": "2026-10-01",
+    "volume_mn": 0.46401,
+    "value_cr": 111.74140354999997,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MANIPUR",
+    "district": "JIRIBAM",
+    "month": "2026-10-01",
+    "volume_mn": 0.338116,
+    "value_cr": 47.37770002100001,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MANIPUR",
+    "district": "TAMENGLONG",
+    "month": "2026-10-01",
+    "volume_mn": 0.324329,
+    "value_cr": 62.48023567499997,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MANIPUR",
+    "district": "CHANDEL",
+    "month": "2026-10-01",
+    "volume_mn": 0.247269,
+    "value_cr": 42.78766482199999,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MANIPUR",
+    "district": "TENGNOUPAL",
+    "month": "2026-10-01",
+    "volume_mn": 0.133738,
+    "value_cr": 28.330030483999998,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MANIPUR",
+    "district": "NONEY",
+    "month": "2026-10-01",
+    "volume_mn": 0.075577,
+    "value_cr": 13.831693433000007,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MANIPUR",
+    "district": "KAMJANG",
+    "month": "2026-10-01",
+    "volume_mn": 0.072168,
+    "value_cr": 14.359395130000005,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MANIPUR",
+    "district": "PHERZAWL",
+    "month": "2026-10-01",
+    "volume_mn": 0.045435,
+    "value_cr": 5.161365044,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MIZORAM",
+    "district": "AIZAWL",
+    "month": "2026-10-01",
+    "volume_mn": 10.638549,
+    "value_cr": 1415.0187390990004,
+    "volume_share_pct": 0.04,
+    "value_share_pct": 0.04
+  },
+  {
+    "state": "MIZORAM",
+    "district": "LUNGLEI",
+    "month": "2026-10-01",
+    "volume_mn": 1.378086,
+    "value_cr": 177.52266056200003,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "MIZORAM",
+    "district": "KOLASIB",
+    "month": "2026-10-01",
+    "volume_mn": 0.992494,
+    "value_cr": 119.34086295500005,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MIZORAM",
+    "district": "LAWNGTLAI",
+    "month": "2026-10-01",
+    "volume_mn": 0.895528,
+    "value_cr": 128.873062932,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MIZORAM",
+    "district": "CHAMPHAI",
+    "month": "2026-10-01",
+    "volume_mn": 0.769277,
+    "value_cr": 118.70605300000005,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MIZORAM",
+    "district": "SERCHHIP",
+    "month": "2026-10-01",
+    "volume_mn": 0.737877,
+    "value_cr": 86.48280301499997,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MIZORAM",
+    "district": "MAMIT",
+    "month": "2026-10-01",
+    "volume_mn": 0.714482,
+    "value_cr": 82.26618492099998,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MIZORAM",
+    "district": "SAIHA",
+    "month": "2026-10-01",
+    "volume_mn": 0.630975,
+    "value_cr": 80.59005049099997,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MIZORAM",
+    "district": "SAITUAL",
+    "month": "2026-10-01",
+    "volume_mn": 0.337063,
+    "value_cr": 39.88488725599998,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MIZORAM",
+    "district": "KHAWZAWL",
+    "month": "2026-10-01",
+    "volume_mn": 0.269546,
+    "value_cr": 32.14525870599999,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "MIZORAM",
+    "district": "HNAHTHIAL",
+    "month": "2026-10-01",
+    "volume_mn": 0.211152,
+    "value_cr": 26.424041708,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "NAGALAND",
+    "district": "DIMAPUR",
+    "month": "2026-10-01",
+    "volume_mn": 5.882104,
+    "value_cr": 816.7149922540001,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "NAGALAND",
+    "district": "KOHIMA",
+    "month": "2026-10-01",
+    "volume_mn": 3.170115,
+    "value_cr": 446.71580504400004,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "NAGALAND",
+    "district": "CHUMOUKEDIMA",
+    "month": "2026-10-01",
+    "volume_mn": 2.926511,
+    "value_cr": 362.68224314799994,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "NAGALAND",
+    "district": "MOKOKCHUNG",
+    "month": "2026-10-01",
+    "volume_mn": 0.985055,
+    "value_cr": 145.764292722,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "NAGALAND",
+    "district": "MON",
+    "month": "2026-10-01",
+    "volume_mn": 0.82609,
+    "value_cr": 96.29354093900002,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "NAGALAND",
+    "district": "WOKHA",
+    "month": "2026-10-01",
+    "volume_mn": 0.490416,
+    "value_cr": 76.511013863,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "NAGALAND",
+    "district": "PEREN",
+    "month": "2026-10-01",
+    "volume_mn": 0.431109,
+    "value_cr": 50.141749051,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "NAGALAND",
+    "district": "TUENSANG",
+    "month": "2026-10-01",
+    "volume_mn": 0.415976,
+    "value_cr": 51.679061027000024,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "NAGALAND",
+    "district": "PHEK",
+    "month": "2026-10-01",
+    "volume_mn": 0.384559,
+    "value_cr": 55.58192161100003,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "NAGALAND",
+    "district": "ZUNHEBOTO",
+    "month": "2026-10-01",
+    "volume_mn": 0.360535,
+    "value_cr": 52.087438085,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "NAGALAND",
+    "district": "KIPHIRE",
+    "month": "2026-10-01",
+    "volume_mn": 0.215386,
+    "value_cr": 29.077431305999987,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "NAGALAND",
+    "district": "LONGLENG",
+    "month": "2026-10-01",
+    "volume_mn": 0.183365,
+    "value_cr": 20.149831486999993,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "NAGALAND",
+    "district": "NOKLAK",
+    "month": "2026-10-01",
+    "volume_mn": 0.075254,
+    "value_cr": 10.400702674000003,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "NAGALAND",
+    "district": "SHAMATOR",
+    "month": "2026-10-01",
+    "volume_mn": 0.068489,
+    "value_cr": 9.278531832999995,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "NAGALAND",
+    "district": "TSEMINYU",
+    "month": "2026-10-01",
+    "volume_mn": 0.059311,
+    "value_cr": 9.200452953000001,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "NAGALAND",
+    "district": "NIULAND",
+    "month": "2026-10-01",
+    "volume_mn": 0.007801,
+    "value_cr": 0.8819782949999999,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "DADRA & NAGAR HAVELI & DAMAN & DIU",
+    "district": "DADRA AND NAGAR HAVELI",
+    "month": "2026-10-01",
+    "volume_mn": 7.801389,
+    "value_cr": 823.9108679320001,
+    "volume_share_pct": 0.03,
+    "value_share_pct": 0.03
+  },
+  {
+    "state": "DADRA & NAGAR HAVELI & DAMAN & DIU",
+    "district": "DAMAN",
+    "month": "2026-10-01",
+    "volume_mn": 4.540699,
+    "value_cr": 476.21626800099995,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "DADRA & NAGAR HAVELI & DAMAN & DIU",
+    "district": "DIU",
+    "month": "2026-10-01",
+    "volume_mn": 0.387096,
+    "value_cr": 64.41074131100007,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "SIKKIM",
+    "district": "GANGTOK",
+    "month": "2026-10-01",
+    "volume_mn": 4.574795,
+    "value_cr": 641.496327607,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "SIKKIM",
+    "district": "NAMCHI",
+    "month": "2026-10-01",
+    "volume_mn": 2.132288,
+    "value_cr": 275.162898378,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "SIKKIM",
+    "district": "PAKYONG",
+    "month": "2026-10-01",
+    "volume_mn": 1.895114,
+    "value_cr": 254.10132532599994,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "SIKKIM",
+    "district": "SORENG",
+    "month": "2026-10-01",
+    "volume_mn": 0.545229,
+    "value_cr": 77.77721676700006,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "SIKKIM",
+    "district": "MANGAN",
+    "month": "2026-10-01",
+    "volume_mn": 0.520363,
+    "value_cr": 90.21166287700007,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "SIKKIM",
+    "district": "GYALSHING",
+    "month": "2026-10-01",
+    "volume_mn": 0.520211,
+    "value_cr": 78.04670981400005,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ANDAMAN AND NICOBAR ISLANDS",
+    "district": "SOUTH ANDAMANS",
+    "month": "2026-10-01",
+    "volume_mn": 4.139566,
+    "value_cr": 626.9751262489999,
+    "volume_share_pct": 0.02,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "ANDAMAN AND NICOBAR ISLANDS",
+    "district": "NORTH AND MIDDLE ANDAMAN",
+    "month": "2026-10-01",
+    "volume_mn": 0.472199,
+    "value_cr": 73.21818276300004,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "ANDAMAN AND NICOBAR ISLANDS",
+    "district": "NICOBARS",
+    "month": "2026-10-01",
+    "volume_mn": 0.131099,
+    "value_cr": 24.010260569999986,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "LADAKH",
+    "district": "LEH",
+    "month": "2026-10-01",
+    "volume_mn": 3.142807,
+    "value_cr": 671.2887026540001,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.02
+  },
+  {
+    "state": "LADAKH",
+    "district": "KARGIL",
+    "month": "2026-10-01",
+    "volume_mn": 1.524885,
+    "value_cr": 217.81014493899994,
+    "volume_share_pct": 0.01,
+    "value_share_pct": 0.01
+  },
+  {
+    "state": "LAKSHADWEEP",
+    "district": "LAKSHADWEEP",
+    "month": "2026-10-01",
+    "volume_mn": 0.786962,
+    "value_cr": 88.11677422800005,
+    "volume_share_pct": 0.0,
+    "value_share_pct": 0.0
+  },
+  {
+    "state": "Unclassified",
+    "district": "Unclassified",
+    "month": "2026-10-01",
+    "volume_mn": 11295.017214,
+    "value_cr": 1255525.3999634425,
+    "volume_share_pct": 44.35,
+    "value_share_pct": 39.82
+  }
+]

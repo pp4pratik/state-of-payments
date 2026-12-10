@@ -8512,5 +8512,575 @@
     "month": "2026-09-01",
     "volume_mn": 4.838006,
     "value_cr": 387.66394309899937
+  },
+  {
+    "app_name": "PhonePe",
+    "month": "2026-11-01",
+    "volume_mn": 11103.240399,
+    "value_cr": 1485693.3308789942
+  },
+  {
+    "app_name": "Google Pay",
+    "month": "2026-11-01",
+    "volume_mn": 7763.958866,
+    "value_cr": 1026446.1757927389
+  },
+  {
+    "app_name": "Paytm",
+    "month": "2026-11-01",
+    "volume_mn": 1939.755433,
+    "value_cr": 217437.45443480613
+  },
+  {
+    "app_name": "Navi",
+    "month": "2026-11-01",
+    "volume_mn": 1357.254161,
+    "value_cr": 69964.09318696019
+  },
+  {
+    "app_name": "super.money",
+    "month": "2026-11-01",
+    "volume_mn": 403.963164,
+    "value_cr": 21191.99726771799
+  },
+  {
+    "app_name": "BHIM",
+    "month": "2026-11-01",
+    "volume_mn": 265.442777,
+    "value_cr": 29266.2465465
+  },
+  {
+    "app_name": "FamApp by Trio",
+    "month": "2026-11-01",
+    "volume_mn": 243.739488,
+    "value_cr": 3370.436374235989
+  },
+  {
+    "app_name": "WhatsApp",
+    "month": "2026-11-01",
+    "volume_mn": 216.452591,
+    "value_cr": 17632.880206713988
+  },
+  {
+    "app_name": "Kotak Mahindra Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 149.83345999999997,
+    "value_cr": 19444.462395806986
+  },
+  {
+    "app_name": "CRED",
+    "month": "2026-11-01",
+    "volume_mn": 142.757569,
+    "value_cr": 60293.0135684949
+  },
+  {
+    "app_name": "Axis Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 133.78181,
+    "value_cr": 15066.228345662985
+  },
+  {
+    "app_name": "ICICI Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 100.17716999999999,
+    "value_cr": 24674.33708556697
+  },
+  {
+    "app_name": "Amazon Pay",
+    "month": "2026-11-01",
+    "volume_mn": 99.993599,
+    "value_cr": 11816.677263447
+  },
+  {
+    "app_name": "Slice Small Finance Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 94.393033,
+    "value_cr": 8519.605384010989
+  },
+  {
+    "app_name": "Mobikwik",
+    "month": "2026-11-01",
+    "volume_mn": 86.925201,
+    "value_cr": 10712.291718200999
+  },
+  {
+    "app_name": "HDFC Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 56.562298,
+    "value_cr": 16724.47542758298
+  },
+  {
+    "app_name": "Yes Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 46.587306999999996,
+    "value_cr": 8242.936007107986
+  },
+  {
+    "app_name": "State Bank of India Apps",
+    "month": "2026-11-01",
+    "volume_mn": 34.578019000000005,
+    "value_cr": 8412.474927365998
+  },
+  {
+    "app_name": "IDFC Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 24.629459999999998,
+    "value_cr": 4315.970452178979
+  },
+  {
+    "app_name": "India Post Payments Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 18.933411,
+    "value_cr": 2211.8537449390005
+  },
+  {
+    "app_name": "Unity Small Finance Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 18.720222000000003,
+    "value_cr": 2566.8178403639995
+  },
+  {
+    "app_name": "Bajaj Finserv",
+    "month": "2026-11-01",
+    "volume_mn": 18.165646,
+    "value_cr": 4462.85388076799
+  },
+  {
+    "app_name": "Groww",
+    "month": "2026-11-01",
+    "volume_mn": 15.320693,
+    "value_cr": 12186.149453902
+  },
+  {
+    "app_name": "POP UPI",
+    "month": "2026-11-01",
+    "volume_mn": 15.006899,
+    "value_cr": 1252.2485717309999
+  },
+  {
+    "app_name": "KreditBee",
+    "month": "2026-11-01",
+    "volume_mn": 12.788225,
+    "value_cr": 457.43777045600007
+  },
+  {
+    "app_name": "IndusInd Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 12.727434999999998,
+    "value_cr": 2829.545618791999
+  },
+  {
+    "app_name": "Airtel Payments Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 12.579026,
+    "value_cr": 1220.090178291999
+  },
+  {
+    "app_name": "Samsung Pay",
+    "month": "2026-11-01",
+    "volume_mn": 11.703803,
+    "value_cr": 839.321853135999
+  },
+  {
+    "app_name": "Shri Ram One",
+    "month": "2026-11-01",
+    "volume_mn": 9.90829,
+    "value_cr": 166.85674846499998
+  },
+  {
+    "app_name": "Federal Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 9.657568000000001,
+    "value_cr": 3604.046792214
+  },
+  {
+    "app_name": "Jio Payments Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 5.616484,
+    "value_cr": 369.3029670849987
+  },
+  {
+    "app_name": "Money View",
+    "month": "2026-11-01",
+    "volume_mn": 5.442467,
+    "value_cr": 571.159003429
+  },
+  {
+    "app_name": "Jupiter Money",
+    "month": "2026-11-01",
+    "volume_mn": 4.850423,
+    "value_cr": 801.3961885769991
+  },
+  {
+    "app_name": "Deutsche Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 4.596006999999999,
+    "value_cr": 275.9052046069989
+  },
+  {
+    "app_name": "Jammu and Kashmir Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 4.437234,
+    "value_cr": 696.769565489999
+  },
+  {
+    "app_name": "Flipkart UPI",
+    "month": "2026-11-01",
+    "volume_mn": 4.247628,
+    "value_cr": 169.716836962999
+  },
+  {
+    "app_name": "Canara Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 4.016587,
+    "value_cr": 1213.075542463
+  },
+  {
+    "app_name": "Bharat Pe",
+    "month": "2026-11-01",
+    "volume_mn": 3.640206,
+    "value_cr": 408.30015107400004
+  },
+  {
+    "app_name": "Kiwi",
+    "month": "2026-11-01",
+    "volume_mn": 3.465695,
+    "value_cr": 731.390517020999
+  },
+  {
+    "app_name": "Ind Money",
+    "month": "2026-11-01",
+    "volume_mn": 2.745264,
+    "value_cr": 1209.744215898999
+  },
+  {
+    "app_name": "Punjab National Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 2.743994,
+    "value_cr": 773.1318508599988
+  },
+  {
+    "app_name": "zagg.money",
+    "month": "2026-11-01",
+    "volume_mn": 2.379453,
+    "value_cr": 15.957433406
+  },
+  {
+    "app_name": "Digikhata",
+    "month": "2026-11-01",
+    "volume_mn": 2.091792,
+    "value_cr": 685.348028226
+  },
+  {
+    "app_name": "One Card",
+    "month": "2026-11-01",
+    "volume_mn": 1.926139,
+    "value_cr": 481.8648226259989
+  },
+  {
+    "app_name": "Omni Card",
+    "month": "2026-11-01",
+    "volume_mn": 1.889593,
+    "value_cr": 119.18933333699901
+  },
+  {
+    "app_name": "Bank of Baroda Apps",
+    "month": "2026-11-01",
+    "volume_mn": 1.813245,
+    "value_cr": 514.9838595329999
+  },
+  {
+    "app_name": "Aditya Birla Capital Digital",
+    "month": "2026-11-01",
+    "volume_mn": 1.810479,
+    "value_cr": 22.104935883999804
+  },
+  {
+    "app_name": "Timepay",
+    "month": "2026-11-01",
+    "volume_mn": 1.799118,
+    "value_cr": 38.482697781
+  },
+  {
+    "app_name": "Indian Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 1.762555,
+    "value_cr": 511.63436713799894
+  },
+  {
+    "app_name": "RBL Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 1.539062,
+    "value_cr": 294.211383639
+  },
+  {
+    "app_name": "AU Small Finance Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 1.5297020000000001,
+    "value_cr": 463.182015340999
+  },
+  {
+    "app_name": "Tata Pay",
+    "month": "2026-11-01",
+    "volume_mn": 1.479817,
+    "value_cr": 370.873299780999
+  },
+  {
+    "app_name": "HSBC Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 1.2280520000000001,
+    "value_cr": 216.84009038899987
+  },
+  {
+    "app_name": "Standard Chartered Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 1.110209,
+    "value_cr": 146.2751513149999
+  },
+  {
+    "app_name": "South Indian Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 1.004681,
+    "value_cr": 320.28008957199995
+  },
+  {
+    "app_name": "Union Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.990241,
+    "value_cr": 361.8260808009988
+  },
+  {
+    "app_name": "Salary Se",
+    "month": "2026-11-01",
+    "volume_mn": 0.873182,
+    "value_cr": 130.4780320509999
+  },
+  {
+    "app_name": "Cheq",
+    "month": "2026-11-01",
+    "volume_mn": 0.848359,
+    "value_cr": 838.173094547999
+  },
+  {
+    "app_name": "Central Bank of India Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.72612,
+    "value_cr": 199.387011929999
+  },
+  {
+    "app_name": "Scapia",
+    "month": "2026-11-01",
+    "volume_mn": 0.654524,
+    "value_cr": 348.29141301100003
+  },
+  {
+    "app_name": "UCO Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.612096,
+    "value_cr": 156.399475738999
+  },
+  {
+    "app_name": "Obopay",
+    "month": "2026-11-01",
+    "volume_mn": 0.547314,
+    "value_cr": 90.03708456899979
+  },
+  {
+    "app_name": "Fino Payments Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.532818,
+    "value_cr": 52.2471637409999
+  },
+  {
+    "app_name": "Kredit Pe",
+    "month": "2026-11-01",
+    "volume_mn": 0.489799,
+    "value_cr": 49.09162544400001
+  },
+  {
+    "app_name": "DBS Digibank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.46896899999999997,
+    "value_cr": 179.1676434019999
+  },
+  {
+    "app_name": "Spice Money",
+    "month": "2026-11-01",
+    "volume_mn": 0.44296,
+    "value_cr": 37.3716208009999
+  },
+  {
+    "app_name": "Jar",
+    "month": "2026-11-01",
+    "volume_mn": 0.439985,
+    "value_cr": 8.317380331
+  },
+  {
+    "app_name": "Bank of India Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.36557,
+    "value_cr": 120.7943376069999
+  },
+  {
+    "app_name": "IDBI Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.355361,
+    "value_cr": 179.218048242
+  },
+  {
+    "app_name": "Karnataka Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.345066,
+    "value_cr": 93.85846483999991
+  },
+  {
+    "app_name": "Suryoday Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.322067,
+    "value_cr": 37.75930933
+  },
+  {
+    "app_name": "City Union Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.294362,
+    "value_cr": 271.53252777599903
+  },
+  {
+    "app_name": "NSDL Payments Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.277947,
+    "value_cr": 19.370874670000003
+  },
+  {
+    "app_name": "Bank of Maharashtra Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.23002899999999998,
+    "value_cr": 73.922618244
+  },
+  {
+    "app_name": "True Balance",
+    "month": "2026-11-01",
+    "volume_mn": 0.227211,
+    "value_cr": 7.5191291
+  },
+  {
+    "app_name": "Fave",
+    "month": "2026-11-01",
+    "volume_mn": 0.146091,
+    "value_cr": 25.560291544
+  },
+  {
+    "app_name": "Curie Money",
+    "month": "2026-11-01",
+    "volume_mn": 0.138093,
+    "value_cr": 21.3403034359999
+  },
+  {
+    "app_name": "Karur Vysya Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.125836,
+    "value_cr": 46.29623502
+  },
+  {
+    "app_name": "Payworld",
+    "month": "2026-11-01",
+    "volume_mn": 0.106429,
+    "value_cr": 9.619492120999999
+  },
+  {
+    "app_name": "Equitas Small Finance Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.102914,
+    "value_cr": 30.925599724999987
+  },
+  {
+    "app_name": "Unimoni",
+    "month": "2026-11-01",
+    "volume_mn": 0.099656,
+    "value_cr": 9.34373907
+  },
+  {
+    "app_name": "Tamilnad Mercantile Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.087322,
+    "value_cr": 34.708166745999996
+  },
+  {
+    "app_name": "Dhani",
+    "month": "2026-11-01",
+    "volume_mn": 0.086667,
+    "value_cr": 5.218354676
+  },
+  {
+    "app_name": "ZET",
+    "month": "2026-11-01",
+    "volume_mn": 0.074979,
+    "value_cr": 5.45200299499999
+  },
+  {
+    "app_name": "Saathi by PayNearBy",
+    "month": "2026-11-01",
+    "volume_mn": 0.074324,
+    "value_cr": 10.969418036999901
+  },
+  {
+    "app_name": "Indian Overseas Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.071721,
+    "value_cr": 26.08134051499989
+  },
+  {
+    "app_name": "Stashfin",
+    "month": "2026-11-01",
+    "volume_mn": 0.058195,
+    "value_cr": 23.410085314
+  },
+  {
+    "app_name": "REVOLUT",
+    "month": "2026-11-01",
+    "volume_mn": 0.05222,
+    "value_cr": 8.603391747
+  },
+  {
+    "app_name": "SnapMint",
+    "month": "2026-11-01",
+    "volume_mn": 0.051915,
+    "value_cr": 3.68073590999999
+  },
+  {
+    "app_name": "Novio",
+    "month": "2026-11-01",
+    "volume_mn": 0.036919,
+    "value_cr": 4.930695878999999
+  },
+  {
+    "app_name": "Lxme UPI",
+    "month": "2026-11-01",
+    "volume_mn": 0.03562,
+    "value_cr": 3.086714577999999
+  },
+  {
+    "app_name": "Punjab Sind Bank Apps",
+    "month": "2026-11-01",
+    "volume_mn": 0.035329,
+    "value_cr": 16.48944836499999
+  },
+  {
+    "app_name": "LivQuik",
+    "month": "2026-11-01",
+    "volume_mn": 0.025708,
+    "value_cr": 3.9797784609999893
+  },
+  {
+    "app_name": "Multipl",
+    "month": "2026-11-01",
+    "volume_mn": 0.020449,
+    "value_cr": 3.8162713879999908
+  },
+  {
+    "app_name": "Others",
+    "month": "2026-11-01",
+    "volume_mn": 5.106624,
+    "value_cr": 392.3381425199996
   }
 ]

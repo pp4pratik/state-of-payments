@@ -1,90 +1,90 @@
 [
   {
     "psp": "Yes Bank",
-    "month": "2026-09-01",
-    "registrations_mn": 41.783189,
-    "approved_pct": 99.07,
-    "bd_pct": 0.67,
-    "td_pct": 0.26
+    "month": "2026-10-01",
+    "registrations_mn": 43.06987,
+    "approved_pct": 99.11,
+    "bd_pct": 0.68,
+    "td_pct": 0.2
   },
   {
     "psp": "Axis Bank",
-    "month": "2026-09-01",
-    "registrations_mn": 20.912074,
-    "approved_pct": 98.36,
-    "bd_pct": 1.36,
-    "td_pct": 0.29
+    "month": "2026-10-01",
+    "registrations_mn": 22.541445,
+    "approved_pct": 98.48,
+    "bd_pct": 1.29,
+    "td_pct": 0.23
   },
   {
     "psp": "ICICI Bank",
-    "month": "2026-09-01",
-    "registrations_mn": 16.634376,
-    "approved_pct": 98.63,
-    "bd_pct": 1.05,
-    "td_pct": 0.33
+    "month": "2026-10-01",
+    "registrations_mn": 17.302394,
+    "approved_pct": 98.72,
+    "bd_pct": 1.03,
+    "td_pct": 0.25
   },
   {
     "psp": "State Bank of India",
-    "month": "2026-09-01",
-    "registrations_mn": 9.547692,
-    "approved_pct": 97.77,
-    "bd_pct": 1.94,
-    "td_pct": 0.3
-  },
-  {
-    "psp": "HDFC Bank",
-    "month": "2026-09-01",
-    "registrations_mn": 7.444814,
-    "approved_pct": 97.78,
-    "bd_pct": 1.96,
+    "month": "2026-10-01",
+    "registrations_mn": 10.000975,
+    "approved_pct": 97.83,
+    "bd_pct": 1.91,
     "td_pct": 0.26
   },
   {
+    "psp": "HDFC Bank",
+    "month": "2026-10-01",
+    "registrations_mn": 7.820624,
+    "approved_pct": 97.92,
+    "bd_pct": 1.87,
+    "td_pct": 0.22
+  },
+  {
     "psp": "BHIM",
-    "month": "2026-09-01",
-    "registrations_mn": 0.720736,
-    "approved_pct": 96.42,
-    "bd_pct": 3.16,
-    "td_pct": 0.42
+    "month": "2026-10-01",
+    "registrations_mn": 0.742031,
+    "approved_pct": 95.89,
+    "bd_pct": 3.72,
+    "td_pct": 0.39
   },
   {
     "psp": "Slice Small Finance Bank",
-    "month": "2026-09-01",
-    "registrations_mn": 0.212062,
-    "approved_pct": 98.67,
+    "month": "2026-10-01",
+    "registrations_mn": 0.236305,
+    "approved_pct": 98.74,
     "bd_pct": 0.97,
-    "td_pct": 0.35
+    "td_pct": 0.3
   },
   {
     "psp": "Kotak Mahindra Bank",
-    "month": "2026-09-01",
-    "registrations_mn": 0.159217,
-    "approved_pct": 94.6,
-    "bd_pct": 4.76,
-    "td_pct": 0.64
-  },
-  {
-    "psp": "Airtel Payments Bank",
-    "month": "2026-09-01",
-    "registrations_mn": 0.050865,
-    "approved_pct": 97.14,
-    "bd_pct": 2.18,
-    "td_pct": 0.67
+    "month": "2026-10-01",
+    "registrations_mn": 0.183412,
+    "approved_pct": 94.94,
+    "bd_pct": 4.37,
+    "td_pct": 0.7
   },
   {
     "psp": "NSDL Payments Bank",
-    "month": "2026-09-01",
-    "registrations_mn": 0.049116,
-    "approved_pct": 82.61,
-    "bd_pct": 17.39,
+    "month": "2026-10-01",
+    "registrations_mn": 0.059305,
+    "approved_pct": 84.51,
+    "bd_pct": 15.49,
     "td_pct": 0.0
   },
   {
+    "psp": "Airtel Payments Bank",
+    "month": "2026-10-01",
+    "registrations_mn": 0.054019,
+    "approved_pct": 97.2,
+    "bd_pct": 2.3,
+    "td_pct": 0.5
+  },
+  {
     "psp": "RBL Bank ",
-    "month": "2026-09-01",
-    "registrations_mn": 0.034965,
-    "approved_pct": 99.25,
-    "bd_pct": 0.63,
-    "td_pct": 0.12
+    "month": "2026-10-01",
+    "registrations_mn": 0.052729,
+    "approved_pct": 99.62,
+    "bd_pct": 0.25,
+    "td_pct": 0.13
   }
 ]

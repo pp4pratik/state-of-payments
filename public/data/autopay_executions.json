@@ -1,402 +1,402 @@
 [
   {
     "bank": "State Bank of India",
-    "month": "2026-09-01",
-    "executions_mn": 571.175726,
-    "approved_pct": 28.68,
-    "bd_pct": 70.56,
-    "td_pct": 0.76
+    "month": "2026-10-01",
+    "executions_mn": 631.856216,
+    "approved_pct": 27.03,
+    "bd_pct": 71.94,
+    "td_pct": 1.03
   },
   {
     "bank": "Bank of Baroda",
-    "month": "2026-09-01",
-    "executions_mn": 189.259306,
-    "approved_pct": 21.93,
-    "bd_pct": 77.6,
-    "td_pct": 0.48
-  },
-  {
-    "bank": "Union Bank Of India",
-    "month": "2026-09-01",
-    "executions_mn": 153.834968,
-    "approved_pct": 24.12,
-    "bd_pct": 75.78,
-    "td_pct": 0.11
-  },
-  {
-    "bank": "Airtel Payments Bank",
-    "month": "2026-09-01",
-    "executions_mn": 152.065059,
-    "approved_pct": 6.57,
-    "bd_pct": 93.02,
-    "td_pct": 0.41
-  },
-  {
-    "bank": "Punjab National Bank",
-    "month": "2026-09-01",
-    "executions_mn": 142.939163,
-    "approved_pct": 23.43,
-    "bd_pct": 76.5,
-    "td_pct": 0.07
-  },
-  {
-    "bank": "India Post Payments Bank",
-    "month": "2026-09-01",
-    "executions_mn": 139.26054,
-    "approved_pct": 8.54,
-    "bd_pct": 91.32,
-    "td_pct": 0.14
-  },
-  {
-    "bank": "Kotak Mahindra Bank",
-    "month": "2026-09-01",
-    "executions_mn": 133.085359,
-    "approved_pct": 21.37,
-    "bd_pct": 77.64,
-    "td_pct": 0.99
-  },
-  {
-    "bank": "HDFC Bank",
-    "month": "2026-09-01",
-    "executions_mn": 126.086107,
-    "approved_pct": 37.53,
-    "bd_pct": 62.38,
-    "td_pct": 0.09
-  },
-  {
-    "bank": "Canara Bank",
-    "month": "2026-09-01",
-    "executions_mn": 107.536047,
-    "approved_pct": 27.26,
-    "bd_pct": 71.0,
-    "td_pct": 1.74
-  },
-  {
-    "bank": "Indian Bank",
-    "month": "2026-09-01",
-    "executions_mn": 89.310457,
-    "approved_pct": 19.36,
-    "bd_pct": 80.57,
-    "td_pct": 0.07
-  },
-  {
-    "bank": "Axis Bank",
-    "month": "2026-09-01",
-    "executions_mn": 75.709834,
-    "approved_pct": 30.75,
-    "bd_pct": 69.18,
-    "td_pct": 0.07
-  },
-  {
-    "bank": "Bank Of India",
-    "month": "2026-09-01",
-    "executions_mn": 71.54108,
-    "approved_pct": 26.1,
-    "bd_pct": 73.03,
-    "td_pct": 0.87
-  },
-  {
-    "bank": "Fino Payments Bank",
-    "month": "2026-09-01",
-    "executions_mn": 56.6147,
-    "approved_pct": 6.48,
-    "bd_pct": 91.94,
-    "td_pct": 1.58
-  },
-  {
-    "bank": "Central Bank of India",
-    "month": "2026-09-01",
-    "executions_mn": 51.066606,
-    "approved_pct": 20.58,
-    "bd_pct": 77.8,
-    "td_pct": 1.61
-  },
-  {
-    "bank": "ICICI Bank",
-    "month": "2026-09-01",
-    "executions_mn": 44.720928,
-    "approved_pct": 47.39,
-    "bd_pct": 51.63,
-    "td_pct": 0.98
-  },
-  {
-    "bank": "Indian Overseas Bank",
-    "month": "2026-09-01",
-    "executions_mn": 40.810887,
-    "approved_pct": 21.12,
-    "bd_pct": 78.73,
-    "td_pct": 0.15
-  },
-  {
-    "bank": "UCO Bank",
-    "month": "2026-09-01",
-    "executions_mn": 39.613386,
-    "approved_pct": 19.75,
-    "bd_pct": 79.75,
-    "td_pct": 0.5
-  },
-  {
-    "bank": "IndusInd Bank",
-    "month": "2026-09-01",
-    "executions_mn": 38.747961,
-    "approved_pct": 18.86,
-    "bd_pct": 80.04,
-    "td_pct": 1.1
-  },
-  {
-    "bank": "Federal Bank",
-    "month": "2026-09-01",
-    "executions_mn": 28.830391,
-    "approved_pct": 22.32,
-    "bd_pct": 77.32,
-    "td_pct": 0.36
-  },
-  {
-    "bank": "Bank of Maharashtra",
-    "month": "2026-09-01",
-    "executions_mn": 23.270463,
-    "approved_pct": 25.2,
-    "bd_pct": 74.7,
-    "td_pct": 0.1
-  },
-  {
-    "bank": "IDBI Bank",
-    "month": "2026-09-01",
-    "executions_mn": 22.905991,
-    "approved_pct": 27.32,
-    "bd_pct": 69.26,
-    "td_pct": 3.42
-  },
-  {
-    "bank": "Karnataka Bank",
-    "month": "2026-09-01",
-    "executions_mn": 16.781738,
-    "approved_pct": 28.61,
-    "bd_pct": 70.87,
-    "td_pct": 0.52
-  },
-  {
-    "bank": "IDFC First Bank",
-    "month": "2026-09-01",
-    "executions_mn": 13.379409,
-    "approved_pct": 26.42,
-    "bd_pct": 72.89,
-    "td_pct": 0.68
-  },
-  {
-    "bank": "Jio Payments Bank",
-    "month": "2026-09-01",
-    "executions_mn": 13.158774,
-    "approved_pct": 7.72,
-    "bd_pct": 92.0,
-    "td_pct": 0.29
-  },
-  {
-    "bank": "AU Small Finance Bank",
-    "month": "2026-09-01",
-    "executions_mn": 12.665011,
-    "approved_pct": 18.42,
-    "bd_pct": 80.9,
-    "td_pct": 0.68
-  },
-  {
-    "bank": "NSDL Payments Bank",
-    "month": "2026-09-01",
-    "executions_mn": 11.703984,
-    "approved_pct": 2.92,
-    "bd_pct": 96.46,
-    "td_pct": 0.62
-  },
-  {
-    "bank": "YES Bank",
-    "month": "2026-09-01",
-    "executions_mn": 11.670305,
-    "approved_pct": 22.07,
-    "bd_pct": 76.55,
-    "td_pct": 1.38
-  },
-  {
-    "bank": "Punjab and Sind Bank",
-    "month": "2026-09-01",
-    "executions_mn": 9.692531,
-    "approved_pct": 19.32,
-    "bd_pct": 79.46,
-    "td_pct": 1.22
-  },
-  {
-    "bank": "Rajasthan Gramin Bank",
-    "month": "2026-09-01",
-    "executions_mn": 9.492762,
-    "approved_pct": 16.08,
-    "bd_pct": 80.87,
-    "td_pct": 3.05
-  },
-  {
-    "bank": "Ujjivan Small Finance Bank",
-    "month": "2026-09-01",
-    "executions_mn": 8.466462,
-    "approved_pct": 17.11,
-    "bd_pct": 82.53,
-    "td_pct": 0.36
-  },
-  {
-    "bank": "Jammu and Kashmir Bank",
-    "month": "2026-09-01",
-    "executions_mn": 8.399432,
-    "approved_pct": 25.57,
-    "bd_pct": 73.38,
-    "td_pct": 1.05
-  },
-  {
-    "bank": "Karur Vysya Bank",
-    "month": "2026-09-01",
-    "executions_mn": 8.349385,
-    "approved_pct": 29.69,
-    "bd_pct": 68.97,
-    "td_pct": 1.34
-  },
-  {
-    "bank": "Karnataka Grameena Bank",
-    "month": "2026-09-01",
-    "executions_mn": 6.770895,
-    "approved_pct": 21.53,
-    "bd_pct": 77.62,
-    "td_pct": 0.85
-  },
-  {
-    "bank": "Uttar Pradesh Gramin Bank",
-    "month": "2026-09-01",
-    "executions_mn": 6.667747,
-    "approved_pct": 15.79,
-    "bd_pct": 82.16,
-    "td_pct": 2.04
-  },
-  {
-    "bank": "Slice Small Finance Bank",
-    "month": "2026-09-01",
-    "executions_mn": 5.477695,
-    "approved_pct": 20.91,
-    "bd_pct": 78.35,
-    "td_pct": 0.74
-  },
-  {
-    "bank": "South Indian Bank",
-    "month": "2026-09-01",
-    "executions_mn": 5.345242,
-    "approved_pct": 34.21,
-    "bd_pct": 65.5,
-    "td_pct": 0.29
-  },
-  {
-    "bank": "Andhra Pradesh Grameena Bank",
-    "month": "2026-09-01",
-    "executions_mn": 4.842657,
-    "approved_pct": 19.96,
-    "bd_pct": 79.62,
-    "td_pct": 0.42
-  },
-  {
-    "bank": "City Union Bank",
-    "month": "2026-09-01",
-    "executions_mn": 4.813299,
-    "approved_pct": 26.35,
-    "bd_pct": 71.57,
-    "td_pct": 2.09
-  },
-  {
-    "bank": "Maharashtra Gramin Bank",
-    "month": "2026-09-01",
-    "executions_mn": 4.676926,
-    "approved_pct": 14.41,
-    "bd_pct": 81.3,
-    "td_pct": 4.29
-  },
-  {
-    "bank": "Tamilnad Mercantile Bank",
-    "month": "2026-09-01",
-    "executions_mn": 4.558564,
-    "approved_pct": 28.76,
-    "bd_pct": 71.07,
-    "td_pct": 0.17
-  },
-  {
-    "bank": "Telangana Grameena Bank",
-    "month": "2026-09-01",
-    "executions_mn": 4.096906,
-    "approved_pct": 16.64,
-    "bd_pct": 81.41,
-    "td_pct": 1.95
-  },
-  {
-    "bank": "Kerala Gramin Bank",
-    "month": "2026-09-01",
-    "executions_mn": 3.568013,
-    "approved_pct": 25.17,
-    "bd_pct": 74.01,
-    "td_pct": 0.82
-  },
-  {
-    "bank": "Equitas Small Finance Bank",
-    "month": "2026-09-01",
-    "executions_mn": 3.391844,
-    "approved_pct": 20.41,
-    "bd_pct": 79.05,
-    "td_pct": 0.54
-  },
-  {
-    "bank": "Bandhan Bank",
-    "month": "2026-09-01",
-    "executions_mn": 3.290204,
-    "approved_pct": 30.11,
-    "bd_pct": 69.44,
-    "td_pct": 0.44
-  },
-  {
-    "bank": "Haryana Gramin Bank",
-    "month": "2026-09-01",
-    "executions_mn": 3.029464,
-    "approved_pct": 14.52,
-    "bd_pct": 84.85,
+    "month": "2026-10-01",
+    "executions_mn": 209.501656,
+    "approved_pct": 20.64,
+    "bd_pct": 78.72,
     "td_pct": 0.63
   },
   {
-    "bank": "DBS Bank India",
-    "month": "2026-09-01",
-    "executions_mn": 2.716761,
-    "approved_pct": 22.5,
-    "bd_pct": 76.36,
-    "td_pct": 1.15
+    "bank": "Union Bank Of India",
+    "month": "2026-10-01",
+    "executions_mn": 169.731101,
+    "approved_pct": 22.91,
+    "bd_pct": 76.45,
+    "td_pct": 0.64
   },
   {
-    "bank": "RBL Bank",
-    "month": "2026-09-01",
-    "executions_mn": 2.514098,
-    "approved_pct": 17.01,
-    "bd_pct": 81.98,
+    "bank": "Punjab National Bank",
+    "month": "2026-10-01",
+    "executions_mn": 157.765005,
+    "approved_pct": 22.18,
+    "bd_pct": 77.34,
+    "td_pct": 0.48
+  },
+  {
+    "bank": "India Post Payments Bank",
+    "month": "2026-10-01",
+    "executions_mn": 152.233043,
+    "approved_pct": 8.05,
+    "bd_pct": 91.29,
+    "td_pct": 0.67
+  },
+  {
+    "bank": "Kotak Mahindra Bank",
+    "month": "2026-10-01",
+    "executions_mn": 145.028192,
+    "approved_pct": 20.49,
+    "bd_pct": 79.44,
+    "td_pct": 0.07
+  },
+  {
+    "bank": "HDFC Bank",
+    "month": "2026-10-01",
+    "executions_mn": 137.758151,
+    "approved_pct": 35.65,
+    "bd_pct": 64.33,
+    "td_pct": 0.01
+  },
+  {
+    "bank": "Canara Bank",
+    "month": "2026-10-01",
+    "executions_mn": 117.228458,
+    "approved_pct": 26.17,
+    "bd_pct": 72.61,
+    "td_pct": 1.23
+  },
+  {
+    "bank": "Airtel Payments Bank",
+    "month": "2026-10-01",
+    "executions_mn": 115.236706,
+    "approved_pct": 8.19,
+    "bd_pct": 91.52,
+    "td_pct": 0.28
+  },
+  {
+    "bank": "Indian Bank",
+    "month": "2026-10-01",
+    "executions_mn": 98.382698,
+    "approved_pct": 18.35,
+    "bd_pct": 81.4,
+    "td_pct": 0.26
+  },
+  {
+    "bank": "Axis Bank",
+    "month": "2026-10-01",
+    "executions_mn": 83.341211,
+    "approved_pct": 29.08,
+    "bd_pct": 70.69,
+    "td_pct": 0.22
+  },
+  {
+    "bank": "Bank Of India",
+    "month": "2026-10-01",
+    "executions_mn": 79.717007,
+    "approved_pct": 24.68,
+    "bd_pct": 74.31,
     "td_pct": 1.01
   },
   {
-    "bank": "Saraswat Co-operative Bank",
-    "month": "2026-09-01",
-    "executions_mn": 2.480193,
-    "approved_pct": 34.3,
-    "bd_pct": 65.34,
+    "bank": "Fino Payments Bank",
+    "month": "2026-10-01",
+    "executions_mn": 61.043436,
+    "approved_pct": 6.22,
+    "bd_pct": 93.61,
+    "td_pct": 0.17
+  },
+  {
+    "bank": "Central Bank of India",
+    "month": "2026-10-01",
+    "executions_mn": 56.778638,
+    "approved_pct": 19.65,
+    "bd_pct": 80.24,
+    "td_pct": 0.11
+  },
+  {
+    "bank": "ICICI Bank",
+    "month": "2026-10-01",
+    "executions_mn": 48.598377,
+    "approved_pct": 45.08,
+    "bd_pct": 54.48,
+    "td_pct": 0.45
+  },
+  {
+    "bank": "Indian Overseas Bank",
+    "month": "2026-10-01",
+    "executions_mn": 45.579574,
+    "approved_pct": 20.02,
+    "bd_pct": 79.62,
     "td_pct": 0.36
   },
   {
+    "bank": "UCO Bank",
+    "month": "2026-10-01",
+    "executions_mn": 43.350978,
+    "approved_pct": 18.72,
+    "bd_pct": 80.48,
+    "td_pct": 0.8
+  },
+  {
+    "bank": "IndusInd Bank",
+    "month": "2026-10-01",
+    "executions_mn": 43.056252,
+    "approved_pct": 17.9,
+    "bd_pct": 80.61,
+    "td_pct": 1.49
+  },
+  {
+    "bank": "Federal Bank",
+    "month": "2026-10-01",
+    "executions_mn": 32.043893,
+    "approved_pct": 20.82,
+    "bd_pct": 78.64,
+    "td_pct": 0.54
+  },
+  {
+    "bank": "Bank of Maharashtra",
+    "month": "2026-10-01",
+    "executions_mn": 25.560816,
+    "approved_pct": 23.98,
+    "bd_pct": 75.88,
+    "td_pct": 0.14
+  },
+  {
+    "bank": "IDBI Bank",
+    "month": "2026-10-01",
+    "executions_mn": 25.142257,
+    "approved_pct": 26.2,
+    "bd_pct": 71.67,
+    "td_pct": 2.13
+  },
+  {
+    "bank": "Karnataka Bank",
+    "month": "2026-10-01",
+    "executions_mn": 18.330763,
+    "approved_pct": 27.13,
+    "bd_pct": 71.88,
+    "td_pct": 0.99
+  },
+  {
+    "bank": "Jio Payments Bank",
+    "month": "2026-10-01",
+    "executions_mn": 14.790612,
+    "approved_pct": 7.86,
+    "bd_pct": 91.86,
+    "td_pct": 0.28
+  },
+  {
+    "bank": "IDFC First Bank",
+    "month": "2026-10-01",
+    "executions_mn": 14.786952,
+    "approved_pct": 24.85,
+    "bd_pct": 74.82,
+    "td_pct": 0.34
+  },
+  {
+    "bank": "AU Small Finance Bank",
+    "month": "2026-10-01",
+    "executions_mn": 14.181027,
+    "approved_pct": 16.84,
+    "bd_pct": 82.74,
+    "td_pct": 0.42
+  },
+  {
+    "bank": "YES Bank",
+    "month": "2026-10-01",
+    "executions_mn": 12.449149,
+    "approved_pct": 21.28,
+    "bd_pct": 77.52,
+    "td_pct": 1.2
+  },
+  {
+    "bank": "NSDL Payments Bank",
+    "month": "2026-10-01",
+    "executions_mn": 11.824791,
+    "approved_pct": 3.17,
+    "bd_pct": 96.47,
+    "td_pct": 0.37
+  },
+  {
+    "bank": "Punjab and Sind Bank",
+    "month": "2026-10-01",
+    "executions_mn": 10.637168,
+    "approved_pct": 18.36,
+    "bd_pct": 79.9,
+    "td_pct": 1.74
+  },
+  {
+    "bank": "Rajasthan Gramin Bank",
+    "month": "2026-10-01",
+    "executions_mn": 10.349555,
+    "approved_pct": 15.22,
+    "bd_pct": 82.82,
+    "td_pct": 1.96
+  },
+  {
+    "bank": "Ujjivan Small Finance Bank",
+    "month": "2026-10-01",
+    "executions_mn": 9.39502,
+    "approved_pct": 16.17,
+    "bd_pct": 83.03,
+    "td_pct": 0.8
+  },
+  {
+    "bank": "Karur Vysya Bank",
+    "month": "2026-10-01",
+    "executions_mn": 9.296731,
+    "approved_pct": 28.05,
+    "bd_pct": 71.38,
+    "td_pct": 0.57
+  },
+  {
+    "bank": "Jammu and Kashmir Bank",
+    "month": "2026-10-01",
+    "executions_mn": 9.067306,
+    "approved_pct": 24.79,
+    "bd_pct": 74.12,
+    "td_pct": 1.1
+  },
+  {
+    "bank": "Uttar Pradesh Gramin Bank",
+    "month": "2026-10-01",
+    "executions_mn": 7.772116,
+    "approved_pct": 14.94,
+    "bd_pct": 82.44,
+    "td_pct": 2.63
+  },
+  {
+    "bank": "Karnataka Grameena Bank",
+    "month": "2026-10-01",
+    "executions_mn": 7.433108,
+    "approved_pct": 20.61,
+    "bd_pct": 77.97,
+    "td_pct": 1.42
+  },
+  {
+    "bank": "Slice Small Finance Bank",
+    "month": "2026-10-01",
+    "executions_mn": 6.296981,
+    "approved_pct": 20.31,
+    "bd_pct": 79.51,
+    "td_pct": 0.17
+  },
+  {
+    "bank": "South Indian Bank",
+    "month": "2026-10-01",
+    "executions_mn": 6.041698,
+    "approved_pct": 31.87,
+    "bd_pct": 66.99,
+    "td_pct": 1.14
+  },
+  {
+    "bank": "Andhra Pradesh Grameena Bank",
+    "month": "2026-10-01",
+    "executions_mn": 5.473572,
+    "approved_pct": 18.88,
+    "bd_pct": 81.01,
+    "td_pct": 0.11
+  },
+  {
+    "bank": "City Union Bank",
+    "month": "2026-10-01",
+    "executions_mn": 5.278647,
+    "approved_pct": 25.12,
+    "bd_pct": 73.14,
+    "td_pct": 1.74
+  },
+  {
+    "bank": "Tamilnad Mercantile Bank",
+    "month": "2026-10-01",
+    "executions_mn": 5.092336,
+    "approved_pct": 26.94,
+    "bd_pct": 72.49,
+    "td_pct": 0.57
+  },
+  {
+    "bank": "Maharashtra Gramin Bank",
+    "month": "2026-10-01",
+    "executions_mn": 5.052519,
+    "approved_pct": 14.03,
+    "bd_pct": 82.54,
+    "td_pct": 3.43
+  },
+  {
+    "bank": "Telangana Grameena Bank",
+    "month": "2026-10-01",
+    "executions_mn": 4.580035,
+    "approved_pct": 15.76,
+    "bd_pct": 81.65,
+    "td_pct": 2.59
+  },
+  {
+    "bank": "Kerala Gramin Bank",
+    "month": "2026-10-01",
+    "executions_mn": 4.103199,
+    "approved_pct": 23.89,
+    "bd_pct": 75.55,
+    "td_pct": 0.56
+  },
+  {
+    "bank": "Equitas Small Finance Bank",
+    "month": "2026-10-01",
+    "executions_mn": 3.640473,
+    "approved_pct": 19.75,
+    "bd_pct": 79.98,
+    "td_pct": 0.27
+  },
+  {
+    "bank": "Haryana Gramin Bank",
+    "month": "2026-10-01",
+    "executions_mn": 3.537697,
+    "approved_pct": 13.63,
+    "bd_pct": 85.05,
+    "td_pct": 1.32
+  },
+  {
+    "bank": "Bandhan Bank",
+    "month": "2026-10-01",
+    "executions_mn": 3.462427,
+    "approved_pct": 30.2,
+    "bd_pct": 69.34,
+    "td_pct": 0.46
+  },
+  {
+    "bank": "RBL Bank",
+    "month": "2026-10-01",
+    "executions_mn": 2.718193,
+    "approved_pct": 16.42,
+    "bd_pct": 82.47,
+    "td_pct": 1.11
+  },
+  {
+    "bank": "DBS Bank India",
+    "month": "2026-10-01",
+    "executions_mn": 2.711141,
+    "approved_pct": 23.04,
+    "bd_pct": 76.64,
+    "td_pct": 0.32
+  },
+  {
+    "bank": "Saraswat Co-operative Bank",
+    "month": "2026-10-01",
+    "executions_mn": 2.697687,
+    "approved_pct": 32.67,
+    "bd_pct": 66.9,
+    "td_pct": 0.43
+  },
+  {
     "bank": "Jana Small Finance Bank",
-    "month": "2026-09-01",
-    "executions_mn": 2.315441,
-    "approved_pct": 11.13,
-    "bd_pct": 87.86,
-    "td_pct": 1.02
+    "month": "2026-10-01",
+    "executions_mn": 2.54112,
+    "approved_pct": 10.75,
+    "bd_pct": 88.8,
+    "td_pct": 0.44
   },
   {
     "bank": "Chhattisgarh Rajya Gramin Bank",
-    "month": "2026-09-01",
-    "executions_mn": 2.14241,
-    "approved_pct": 12.46,
-    "bd_pct": 84.15,
-    "td_pct": 3.39
+    "month": "2026-10-01",
+    "executions_mn": 2.268473,
+    "approved_pct": 12.39,
+    "bd_pct": 85.86,
+    "td_pct": 1.76
   }
 ]

@@ -4718,5 +4718,245 @@
     "month": "2026-09-01",
     "volume_mn": 2894.010000000002,
     "value_cr": 402044.01
+  },
+  {
+    "description": "Groceries and supermarkets",
+    "mcc": "5411",
+    "type": "High Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 3980.79,
+    "value_cr": 93495.1
+  },
+  {
+    "description": "Fast food restaurants",
+    "mcc": "5814",
+    "type": "High Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 1508.47,
+    "value_cr": 19606.71
+  },
+  {
+    "description": "Eating places and restaurants",
+    "mcc": "5812",
+    "type": "High Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 1253.67,
+    "value_cr": 23540.2
+  },
+  {
+    "description": "Telecommunication services, including local and long distance calls, credit card calls, calls through use of magnetic stripe reading telephones and faxes",
+    "mcc": "4814",
+    "type": "High Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 821.16,
+    "value_cr": 23865.54
+  },
+  {
+    "description": "Service stations (with or without ancillary services)",
+    "mcc": "5541",
+    "type": "High Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 761.95,
+    "value_cr": 46933.29
+  },
+  {
+    "description": "Bakeries",
+    "mcc": "5462",
+    "type": "High Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 492.41,
+    "value_cr": 7783.09
+  },
+  {
+    "description": "Cigar shops and stands",
+    "mcc": "5993",
+    "type": "High Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 483.9,
+    "value_cr": 3389.0
+  },
+  {
+    "description": "Drug stores and pharmacies",
+    "mcc": "5912",
+    "type": "High Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 321.5,
+    "value_cr": 13258.28
+  },
+  {
+    "description": "Dairies",
+    "mcc": "5451",
+    "type": "High Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 267.92,
+    "value_cr": 6678.67
+  },
+  {
+    "description": "Debt collection agencies",
+    "mcc": "7322",
+    "type": "High Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 259.48,
+    "value_cr": 90797.04
+  },
+  {
+    "description": "Purchase of digital gold",
+    "mcc": "5412",
+    "type": "Medium Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 254.9,
+    "value_cr": 3161.94
+  },
+  {
+    "description": "Package shops beer, wine and liquor",
+    "mcc": "5921",
+    "type": "Medium Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 231.65,
+    "value_cr": 9937.63
+  },
+  {
+    "description": "Candy, nut and confectionery shops",
+    "mcc": "5441",
+    "type": "Medium Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 148.86,
+    "value_cr": 3479.79
+  },
+  {
+    "description": "Online Marketplaces",
+    "mcc": "5262",
+    "type": "Medium Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 147.54,
+    "value_cr": 8457.05
+  },
+  {
+    "description": "Utilities electric, gas, water and sanitary",
+    "mcc": "4900",
+    "type": "Medium Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 135.5,
+    "value_cr": 22271.21
+  },
+  {
+    "description": "Freezer and locker meat provisioners",
+    "mcc": "5422",
+    "type": "Medium Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 134.66,
+    "value_cr": 4734.91
+  },
+  {
+    "description": "Family clothing shops",
+    "mcc": "5651",
+    "type": "Medium Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 129.49,
+    "value_cr": 13817.56
+  },
+  {
+    "description": "Government services not elsewhere classified",
+    "mcc": "9399",
+    "type": "Medium Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 123.1,
+    "value_cr": 9462.75
+  },
+  {
+    "description": "Variety stores",
+    "mcc": "5331",
+    "type": "Medium Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 116.04,
+    "value_cr": 4955.98
+  },
+  {
+    "description": "Beauty and barber shops",
+    "mcc": "7230",
+    "type": "Medium Transacting",
+    "month": "2026-11-01",
+    "volume_mn": 98.44,
+    "value_cr": 2962.93
+  },
+  {
+    "description": "Mens and womens clothing shops",
+    "mcc": "5691",
+    "type": "All Other",
+    "month": "2026-11-01",
+    "volume_mn": 93.31,
+    "value_cr": 12319.11
+  },
+  {
+    "description": "Drinking places (alcoholic beverages) bars, taverns, night-clubs, cocktail lounges and discothques",
+    "mcc": "5813",
+    "type": "All Other",
+    "month": "2026-11-01",
+    "volume_mn": 90.5,
+    "value_cr": 3724.29
+  },
+  {
+    "description": "Electronics repair shops",
+    "mcc": "7622",
+    "type": "All Other",
+    "month": "2026-11-01",
+    "volume_mn": 87.31,
+    "value_cr": 2498.17
+  },
+  {
+    "description": "Department stores",
+    "mcc": "5311",
+    "type": "All Other",
+    "month": "2026-11-01",
+    "volume_mn": 86.92,
+    "value_cr": 5766.41
+  },
+  {
+    "description": "Securities brokers and dealers",
+    "mcc": "6211",
+    "type": "All Other",
+    "month": "2026-11-01",
+    "volume_mn": 85.61,
+    "value_cr": 61734.73
+  },
+  {
+    "description": "Electronics shops",
+    "mcc": "5732",
+    "type": "All Other",
+    "month": "2026-11-01",
+    "volume_mn": 85.29,
+    "value_cr": 11776.89
+  },
+  {
+    "description": "Mens, womens and childrens uniforms and commercial clothing",
+    "mcc": "5137",
+    "type": "All Other",
+    "month": "2026-11-01",
+    "volume_mn": 82.83,
+    "value_cr": 9013.66
+  },
+  {
+    "description": "Digital Goods: Media, Books, Movies, Music",
+    "mcc": "5815",
+    "type": "All Other",
+    "month": "2026-11-01",
+    "volume_mn": 75.9,
+    "value_cr": 1895.77
+  },
+  {
+    "description": "Cosmetic Stores",
+    "mcc": "5977",
+    "type": "All Other",
+    "month": "2026-11-01",
+    "volume_mn": 71.54,
+    "value_cr": 3789.8
+  },
+  {
+    "description": "Others",
+    "mcc": "",
+    "type": "All Other",
+    "month": "2026-11-01",
+    "volume_mn": 3051.109999999997,
+    "value_cr": 435224.8800000001
   }
 ]
